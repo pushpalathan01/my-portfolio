@@ -1,3 +1,4 @@
+
 /// <reference types="vitest/config" />
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
@@ -5,6 +6,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 // ARCHITECTURE.md §4. No deployment: dist/ is produced locally only.
 export default defineConfig({
+  base: '/my-portfolio/',
   plugins: [react(), tailwindcss()],
   test: {
     environment: 'jsdom',
