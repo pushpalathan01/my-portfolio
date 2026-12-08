@@ -1,0 +1,235 @@
+{
+  "320x640": {
+    "checks": {
+      "viewport": "320x640",
+      "horizontalOverflow": false,
+      "h1Count": 1,
+      "h1Text": "Pushpalatha N",
+      "nameLines": 1,
+      "nameFitsColumn": true,
+      "nameOverlapsPhoto": false,
+      "photoAboveEyebrow": true,
+      "order": "hero__photo > hero__eyebrow > hero__name > hero__roles > hero__summary > glance",
+      "roleLines": [
+        "Full Stack Developer",
+        "MERN Stack Developer",
+        "Software Engineer"
+      ],
+      "visibleHeadline": "Full Stack Developer MERN Stack Developer Software Engineer",
+      "eyebrowText": "Karnataka, India",
+      "firstScreen": {
+        "eyebrow": true,
+        "name": true,
+        "roles": true,
+        "photo": true
+      },
+      "summaryExact": true,
+      "aboutSectionPresent": false,
+      "glance": [
+        "Experience: 3 years",
+        "Last role: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+        "Core stack: React, Node.js, Express, MongoDB",
+        "Education: BCA, CGPA 9.4"
+      ],
+      "photo": {
+        "complete": true,
+        "naturalSize": "899x1599",
+        "renderedSize": "90x160",
+        "renderedRatio": 1.778,
+        "naturalRatio": 1.779,
+        "alt": "Portrait of Pushpalatha N",
+        "filter": "none",
+        "borderRadius": "0px",
+        "borderWidth": "0px",
+        "boxShadow": "none",
+        "objectFit": "fill",
+        "clipPath": "none",
+        "opacity": "1",
+        "mixBlend": "normal"
+      },
+      "bannedWordsFound": []
+    },
+    "requests": [
+      "http://localhost:8765/",
+      "http://localhost:8765/styles.css",
+      "http://localhost:8765/assets/profile-photo.jpg",
+      "http://localhost:8765/favicon.ico"
+    ]
+  },
+  "375x812": {
+    "checks": {
+      "viewport": "375x812",
+      "horizontalOverflow": false,
+      "h1Count": 1,
+      "h1Text": "Pushpalatha N",
+      "nameLines": 1,
+      "nameFitsColumn": true,
+      "nameOverlapsPhoto": false,
+      "photoAboveEyebrow": true,
+      "order": "hero__photo > hero__eyebrow > hero__name > hero__roles > hero__summary > glance",
+      "roleLines": [
+        "Full Stack Developer",
+        "MERN Stack Developer",
+        "Software Engineer"
+      ],
+      "visibleHeadline": "Full Stack Developer MERN Stack Developer Software Engineer",
+      "eyebrowText": "Karnataka, India",
+      "firstScreen": {
+        "eyebrow": true,
+        "name": true,
+        "roles": true,
+        "photo": true
+      },
+      "summaryExact": true,
+      "aboutSectionPresent": false,
+      "glance": [
+        "Experience: 3 years",
+        "Last role: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+        "Core stack: React, Node.js, Express, MongoDB",
+        "Education: BCA, CGPA 9.4"
+      ],
+      "photo": {
+        "complete": true,
+        "naturalSize": "899x1599",
+        "renderedSize": "90x160",
+        "renderedRatio": 1.778,
+        "naturalRatio": 1.779,
+        "alt": "Portrait of Pushpalatha N",
+        "filter": "none",
+        "borderRadius": "0px",
+        "borderWidth": "0px",
+        "boxShadow": "none",
+        "objectFit": "fill",
+        "clipPath": "none",
+        "opacity": "1",
+        "mixBlend": "normal"
+      },
+      "bannedWordsFound": []
+    },
+    "requests": [
+      "http://localhost:8765/",
+      "http://localhost:8765/styles.css",
+      "http://localhost:8765/assets/profile-photo.jpg"
+    ]
+  },
+  "768x1024": {
+    "checks": {
+      "viewport": "768x1024",
+      "horizontalOverflow": false,
+      "h1Count": 1,
+      "h1Text": "Pushpalatha N",
+      "nameLines": 1,
+      "nameFitsColumn": true,
+      "nameOverlapsPhoto": false,
+      "photoAboveEyebrow": false,
+      "order": "hero__eyebrow > hero__photo > hero__name > hero__roles > hero__summary > glance",
+      "roleLines": [
+        "Full Stack Developer | MERN Stack Developer | Software Engineer"
+      ],
+      "visibleHeadline": "Full Stack Developer | MERN Stack Developer | Software Engineer",
+      "eyebrowText": "Karnataka, India",
+      "firstScreen": {
+        "eyebrow": true,
+        "name": true,
+        "roles": true,
+        "photo": true
+      },
+      "summaryExact": true,
+      "aboutSectionPresent": false,
+      "glance": [
+        "Experience: 3 years",
+        "Last role: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+        "Core stack: React, Node.js, Express, MongoDB",
+        "Education: BCA, CGPA 9.4"
+      ],
+      "photo": {
+        "complete": true,
+        "naturalSize": "899x1599",
+        "renderedSize": "120x213",
+        "renderedRatio": 1.779,
+        "naturalRatio": 1.779,
+        "alt": "Portrait of Pushpalatha N",
+        "filter": "none",
+        "borderRadius": "0px",
+        "borderWidth": "0px",
+        "boxShadow": "none",
+        "objectFit": "fill",
+        "clipPath": "none",
+        "opacity": "1",
+        "mixBlend": "normal"
+      },
+      "bannedWordsFound": []
+    },
+    "requests": [
+      "http://localhost:8765/",
+      "http://localhost:8765/styles.css",
+      "http://localhost:8765/assets/profile-photo.jpg"
+    ]
+  },
+  "1440x900": {
+    "checks": {
+      "viewport": "1440x900",
+      "horizontalOverflow": false,
+      "h1Count": 1,
+      "h1Text": "Pushpalatha N",
+      "nameLines": 1,
+      "nameFitsColumn": true,
+      "nameOverlapsPhoto": false,
+      "photoAboveEyebrow": false,
+      "order": "hero__eyebrow > hero__photo > hero__name > hero__roles > hero__summary > glance",
+      "roleLines": [
+        "Full Stack Developer | MERN Stack Developer |",
+        "Software Engineer"
+      ],
+      "visibleHeadline": "Full Stack Developer | MERN Stack Developer | Software Engineer",
+      "eyebrowText": "Karnataka, India",
+      "firstScreen": {
+        "eyebrow": true,
+        "name": true,
+        "roles": true,
+        "photo": true
+      },
+      "summaryExact": true,
+      "aboutSectionPresent": false,
+      "glance": [
+        "Experience: 3 years",
+        "Last role: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+        "Core stack: React, Node.js, Express, MongoDB",
+        "Education: BCA, CGPA 9.4"
+      ],
+      "photo": {
+        "complete": true,
+        "naturalSize": "899x1599",
+        "renderedSize": "240x427",
+        "renderedRatio": 1.779,
+        "naturalRatio": 1.779,
+        "alt": "Portrait of Pushpalatha N",
+        "filter": "none",
+        "borderRadius": "0px",
+        "borderWidth": "0px",
+        "boxShadow": "none",
+        "objectFit": "fill",
+        "clipPath": "none",
+        "opacity": "1",
+        "mixBlend": "normal"
+      },
+      "bannedWordsFound": []
+    },
+    "requests": [
+      "http://localhost:8765/",
+      "http://localhost:8765/styles.css",
+      "http://localhost:8765/assets/profile-photo.jpg"
+    ]
+  },
+  "axRoles": [
+    "heading: Pushpalatha N",
+    "list: Professional roles",
+    "image: Portrait of Pushpalatha N",
+    "StaticText: Pushpalatha N",
+    "StaticText: Full Stack Developer",
+    "StaticText: MERN Stack Developer",
+    "StaticText: Software Engineer",
+    "StaticText: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026"
+  ],
+  "printPhotoDisplay": "none"
+}

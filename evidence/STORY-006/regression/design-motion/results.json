@@ -1,0 +1,959 @@
+{
+  "noJs": {
+    "htmlLang": "en",
+    "jsClass": false,
+    "h1": [
+      "Pushpalatha N"
+    ],
+    "landmarks": {
+      "header": 1,
+      "main": 1,
+      "footer": 1
+    },
+    "firstFocusable": "Skip to content",
+    "skipTarget": true,
+    "roles": [
+      "Full Stack Developer|",
+      "MERN Stack Developer|",
+      "Software Engineer",
+      "Full Stack Developer|",
+      "MERN Stack Developer|",
+      "Software Engineer"
+    ],
+    "highlights": [
+      "3 years",
+      "8+ enterprise-scale MERN applications",
+      "30–40% faster responses"
+    ],
+    "glance": [
+      "Experience: 3 years",
+      "Last role: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+      "Core stack: React, Node.js, Express, MongoDB",
+      "Education: BCA, CGPA 9.4"
+    ],
+    "projectHeader": [
+      "02 · Selected projects",
+      "Selected Projects",
+      "6 projects · 2023–2026"
+    ],
+    "cards": [
+      {
+        "title": "Kolar Nirmithi Kendra",
+        "desc": "Full-stack MERN application",
+        "labels": [
+          "MERN",
+          "MongoDB",
+          "React"
+        ],
+        "points": [
+          "Developed full-stack MERN application, improving operational efficiency by ~35%.",
+          "Enhanced MongoDB queries, cutting data retrieval time by ~40%.",
+          "Strengthened frontend performance through reusable React components."
+        ],
+        "period": "2023–2024"
+      },
+      {
+        "title": "ExamGPT",
+        "desc": "AI-driven exam prep platform",
+        "labels": [
+          "Node.js",
+          "MongoDB"
+        ],
+        "points": [
+          "Delivered AI-driven exam prep platform with adaptive tests and analytics.",
+          "Improved Node.js APIs and MongoDB queries, boosting response speed by ~40–60%.",
+          "Enabled real-time performance tracking to increase user engagement."
+        ],
+        "period": "2024–2025"
+      },
+      {
+        "title": "Avola App",
+        "desc": "Production-grade MERN application",
+        "labels": [
+          "MERN"
+        ],
+        "points": [
+          "Developed a production-grade MERN application with active users.",
+          "Managed API design, authentication, and performance tuning.",
+          "Worked with product and design teams during active development."
+        ],
+        "period": "2025–2026"
+      },
+      {
+        "title": "Company Product — Collegemate",
+        "desc": "Live company product",
+        "labels": [],
+        "points": [
+          "Developed core modules for a live company product used by real users.",
+          "Integrated backend APIs with frontend components for reliable data flow.",
+          "Ensured scalability, data consistency, and maintainable code."
+        ],
+        "period": "2024–2025"
+      },
+      {
+        "title": "Reho UPVC — Admin Panel",
+        "desc": "Admin dashboard",
+        "labels": [
+          "React",
+          "Node.js"
+        ],
+        "points": [
+          "Developed an admin dashboard using React and Node.js.",
+          "Established role-based access control and secure API integration.",
+          "Improved database queries and streamlined admin workflows."
+        ],
+        "period": "2025–2026"
+      },
+      {
+        "title": "SpaceMaster.io — MERN Full Stack Project",
+        "desc": "Public website and admin dashboard",
+        "labels": [
+          "MERN",
+          "REST APIs",
+          "MongoDB"
+        ],
+        "points": [
+          "Engineered end-to-end MERN application with public website and admin dashboard.",
+          "Integrated secure REST APIs and optimized MongoDB queries."
+        ],
+        "period": "2024"
+      }
+    ],
+    "revealElements": 19,
+    "revealHidden": 0,
+    "images": 0,
+    "bgImagesUrl": 0,
+    "links": [
+      "#main",
+      "#top",
+      "mailto:pushpalatha6000@gmail.com",
+      "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+      "https://github.com/pushpalathan01",
+      "#projects",
+      "mailto:pushpalatha6000@gmail.com",
+      "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+      "https://github.com/pushpalathan01",
+      "#top"
+    ],
+    "overflowX": false,
+    "fonts": {
+      "body": "\"Inter Variable\"",
+      "mono": "\"JetBrains Mono Variable\"",
+      "loaded": [
+        "Inter Variable U+0-FF, U+13",
+        "JetBrains Mono Variable U+0-FF, U+13"
+      ]
+    },
+    "nameOneLine": true,
+    "enterAnimation": "enter",
+    "meshAnimation": "spin",
+    "heroHeight": 900,
+    "vh": 900,
+    "paused": false
+  },
+  "js-375": {
+    "facts": {
+      "htmlLang": "en",
+      "jsClass": true,
+      "h1": [
+        "Pushpalatha N"
+      ],
+      "landmarks": {
+        "header": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "firstFocusable": "Skip to content",
+      "skipTarget": true,
+      "roles": [
+        "Full Stack Developer|",
+        "MERN Stack Developer|",
+        "Software Engineer",
+        "Full Stack Developer|",
+        "MERN Stack Developer|",
+        "Software Engineer"
+      ],
+      "highlights": [
+        "3 years",
+        "8+ enterprise-scale MERN applications",
+        "30–40% faster responses"
+      ],
+      "glance": [
+        "Experience: 3 years",
+        "Last role: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+        "Core stack: React, Node.js, Express, MongoDB",
+        "Education: BCA, CGPA 9.4"
+      ],
+      "projectHeader": [
+        "02 · Selected projects",
+        "Selected Projects",
+        "6 projects · 2023–2026"
+      ],
+      "cards": [
+        {
+          "title": "Kolar Nirmithi Kendra",
+          "desc": "Full-stack MERN application",
+          "labels": [
+            "MERN",
+            "MongoDB",
+            "React"
+          ],
+          "points": [
+            "Developed full-stack MERN application, improving operational efficiency by ~35%.",
+            "Enhanced MongoDB queries, cutting data retrieval time by ~40%.",
+            "Strengthened frontend performance through reusable React components."
+          ],
+          "period": "2023–2024"
+        },
+        {
+          "title": "ExamGPT",
+          "desc": "AI-driven exam prep platform",
+          "labels": [
+            "Node.js",
+            "MongoDB"
+          ],
+          "points": [
+            "Delivered AI-driven exam prep platform with adaptive tests and analytics.",
+            "Improved Node.js APIs and MongoDB queries, boosting response speed by ~40–60%.",
+            "Enabled real-time performance tracking to increase user engagement."
+          ],
+          "period": "2024–2025"
+        },
+        {
+          "title": "Avola App",
+          "desc": "Production-grade MERN application",
+          "labels": [
+            "MERN"
+          ],
+          "points": [
+            "Developed a production-grade MERN application with active users.",
+            "Managed API design, authentication, and performance tuning.",
+            "Worked with product and design teams during active development."
+          ],
+          "period": "2025–2026"
+        },
+        {
+          "title": "Company Product — Collegemate",
+          "desc": "Live company product",
+          "labels": [],
+          "points": [
+            "Developed core modules for a live company product used by real users.",
+            "Integrated backend APIs with frontend components for reliable data flow.",
+            "Ensured scalability, data consistency, and maintainable code."
+          ],
+          "period": "2024–2025"
+        },
+        {
+          "title": "Reho UPVC — Admin Panel",
+          "desc": "Admin dashboard",
+          "labels": [
+            "React",
+            "Node.js"
+          ],
+          "points": [
+            "Developed an admin dashboard using React and Node.js.",
+            "Established role-based access control and secure API integration.",
+            "Improved database queries and streamlined admin workflows."
+          ],
+          "period": "2025–2026"
+        },
+        {
+          "title": "SpaceMaster.io — MERN Full Stack Project",
+          "desc": "Public website and admin dashboard",
+          "labels": [
+            "MERN",
+            "REST APIs",
+            "MongoDB"
+          ],
+          "points": [
+            "Engineered end-to-end MERN application with public website and admin dashboard.",
+            "Integrated secure REST APIs and optimized MongoDB queries."
+          ],
+          "period": "2024"
+        }
+      ],
+      "revealElements": 19,
+      "revealHidden": 0,
+      "images": 0,
+      "bgImagesUrl": 0,
+      "links": [
+        "#main",
+        "#top",
+        "mailto:pushpalatha6000@gmail.com",
+        "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+        "https://github.com/pushpalathan01",
+        "#projects",
+        "mailto:pushpalatha6000@gmail.com",
+        "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+        "https://github.com/pushpalathan01",
+        "#top"
+      ],
+      "overflowX": false,
+      "fonts": {
+        "body": "\"Inter Variable\"",
+        "mono": "\"JetBrains Mono Variable\"",
+        "loaded": [
+          "Inter Variable U+0-FF, U+13",
+          "JetBrains Mono Variable U+0-FF, U+13"
+        ]
+      },
+      "nameOneLine": true,
+      "enterAnimation": "enter",
+      "meshAnimation": "spin",
+      "heroHeight": 1485,
+      "vh": 812,
+      "paused": true,
+      "revealHiddenBeforeScroll": 19
+    },
+    "hydrated": true,
+    "console": [],
+    "requests": [
+      "http://localhost:4173/",
+      "http://localhost:4173/assets/index-Cpy342E-.js",
+      "http://localhost:4173/assets/index-DbmKu4cg.css",
+      "http://localhost:4173/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "http://localhost:4173/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+    ],
+    "thirdParty": [],
+    "contrast": {
+      "checked": 142,
+      "lowest": [
+        {
+          "text": "Degree",
+          "ratio": 5.37
+        },
+        {
+          "text": "Courses",
+          "ratio": 5.37
+        },
+        {
+          "text": "Email",
+          "ratio": 5.37
+        },
+        {
+          "text": "Selected projects",
+          "ratio": 5.64
+        },
+        {
+          "text": "Experience",
+          "ratio": 5.9
+        }
+      ]
+    }
+  },
+  "js-1440": {
+    "facts": {
+      "htmlLang": "en",
+      "jsClass": true,
+      "h1": [
+        "Pushpalatha N"
+      ],
+      "landmarks": {
+        "header": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "firstFocusable": "Skip to content",
+      "skipTarget": true,
+      "roles": [
+        "Full Stack Developer|",
+        "MERN Stack Developer|",
+        "Software Engineer",
+        "Full Stack Developer|",
+        "MERN Stack Developer|",
+        "Software Engineer"
+      ],
+      "highlights": [
+        "3 years",
+        "8+ enterprise-scale MERN applications",
+        "30–40% faster responses"
+      ],
+      "glance": [
+        "Experience: 3 years",
+        "Last role: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+        "Core stack: React, Node.js, Express, MongoDB",
+        "Education: BCA, CGPA 9.4"
+      ],
+      "projectHeader": [
+        "02 · Selected projects",
+        "Selected Projects",
+        "6 projects · 2023–2026"
+      ],
+      "cards": [
+        {
+          "title": "Kolar Nirmithi Kendra",
+          "desc": "Full-stack MERN application",
+          "labels": [
+            "MERN",
+            "MongoDB",
+            "React"
+          ],
+          "points": [
+            "Developed full-stack MERN application, improving operational efficiency by ~35%.",
+            "Enhanced MongoDB queries, cutting data retrieval time by ~40%.",
+            "Strengthened frontend performance through reusable React components."
+          ],
+          "period": "2023–2024"
+        },
+        {
+          "title": "ExamGPT",
+          "desc": "AI-driven exam prep platform",
+          "labels": [
+            "Node.js",
+            "MongoDB"
+          ],
+          "points": [
+            "Delivered AI-driven exam prep platform with adaptive tests and analytics.",
+            "Improved Node.js APIs and MongoDB queries, boosting response speed by ~40–60%.",
+            "Enabled real-time performance tracking to increase user engagement."
+          ],
+          "period": "2024–2025"
+        },
+        {
+          "title": "Avola App",
+          "desc": "Production-grade MERN application",
+          "labels": [
+            "MERN"
+          ],
+          "points": [
+            "Developed a production-grade MERN application with active users.",
+            "Managed API design, authentication, and performance tuning.",
+            "Worked with product and design teams during active development."
+          ],
+          "period": "2025–2026"
+        },
+        {
+          "title": "Company Product — Collegemate",
+          "desc": "Live company product",
+          "labels": [],
+          "points": [
+            "Developed core modules for a live company product used by real users.",
+            "Integrated backend APIs with frontend components for reliable data flow.",
+            "Ensured scalability, data consistency, and maintainable code."
+          ],
+          "period": "2024–2025"
+        },
+        {
+          "title": "Reho UPVC — Admin Panel",
+          "desc": "Admin dashboard",
+          "labels": [
+            "React",
+            "Node.js"
+          ],
+          "points": [
+            "Developed an admin dashboard using React and Node.js.",
+            "Established role-based access control and secure API integration.",
+            "Improved database queries and streamlined admin workflows."
+          ],
+          "period": "2025–2026"
+        },
+        {
+          "title": "SpaceMaster.io — MERN Full Stack Project",
+          "desc": "Public website and admin dashboard",
+          "labels": [
+            "MERN",
+            "REST APIs",
+            "MongoDB"
+          ],
+          "points": [
+            "Engineered end-to-end MERN application with public website and admin dashboard.",
+            "Integrated secure REST APIs and optimized MongoDB queries."
+          ],
+          "period": "2024"
+        }
+      ],
+      "revealElements": 19,
+      "revealHidden": 0,
+      "images": 0,
+      "bgImagesUrl": 0,
+      "links": [
+        "#main",
+        "#top",
+        "mailto:pushpalatha6000@gmail.com",
+        "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+        "https://github.com/pushpalathan01",
+        "#projects",
+        "mailto:pushpalatha6000@gmail.com",
+        "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+        "https://github.com/pushpalathan01",
+        "#top"
+      ],
+      "overflowX": false,
+      "fonts": {
+        "body": "\"Inter Variable\"",
+        "mono": "\"JetBrains Mono Variable\"",
+        "loaded": [
+          "Inter Variable U+0-FF, U+13",
+          "JetBrains Mono Variable U+0-FF, U+13"
+        ]
+      },
+      "nameOneLine": true,
+      "enterAnimation": "enter",
+      "meshAnimation": "spin",
+      "heroHeight": 900,
+      "vh": 900,
+      "paused": true,
+      "revealHiddenBeforeScroll": 19
+    },
+    "hydrated": true,
+    "console": [],
+    "requests": [
+      "http://localhost:4173/",
+      "http://localhost:4173/assets/index-Cpy342E-.js",
+      "http://localhost:4173/assets/index-DbmKu4cg.css",
+      "http://localhost:4173/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "http://localhost:4173/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+    ],
+    "thirdParty": [],
+    "contrast": {
+      "checked": 142,
+      "lowest": [
+        {
+          "text": "Degree",
+          "ratio": 5.37
+        },
+        {
+          "text": "Courses",
+          "ratio": 5.37
+        },
+        {
+          "text": "Email",
+          "ratio": 5.37
+        },
+        {
+          "text": "Selected projects",
+          "ratio": 5.64
+        },
+        {
+          "text": "Experience",
+          "ratio": 5.9
+        }
+      ]
+    }
+  },
+  "js-320": {
+    "facts": {
+      "htmlLang": "en",
+      "jsClass": true,
+      "h1": [
+        "Pushpalatha N"
+      ],
+      "landmarks": {
+        "header": 1,
+        "main": 1,
+        "footer": 1
+      },
+      "firstFocusable": "Skip to content",
+      "skipTarget": true,
+      "roles": [
+        "Full Stack Developer|",
+        "MERN Stack Developer|",
+        "Software Engineer",
+        "Full Stack Developer|",
+        "MERN Stack Developer|",
+        "Software Engineer"
+      ],
+      "highlights": [
+        "3 years",
+        "8+ enterprise-scale MERN applications",
+        "30–40% faster responses"
+      ],
+      "glance": [
+        "Experience: 3 years",
+        "Last role: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+        "Core stack: React, Node.js, Express, MongoDB",
+        "Education: BCA, CGPA 9.4"
+      ],
+      "projectHeader": [
+        "02 · Selected projects",
+        "Selected Projects",
+        "6 projects · 2023–2026"
+      ],
+      "cards": [
+        {
+          "title": "Kolar Nirmithi Kendra",
+          "desc": "Full-stack MERN application",
+          "labels": [
+            "MERN",
+            "MongoDB",
+            "React"
+          ],
+          "points": [
+            "Developed full-stack MERN application, improving operational efficiency by ~35%.",
+            "Enhanced MongoDB queries, cutting data retrieval time by ~40%.",
+            "Strengthened frontend performance through reusable React components."
+          ],
+          "period": "2023–2024"
+        },
+        {
+          "title": "ExamGPT",
+          "desc": "AI-driven exam prep platform",
+          "labels": [
+            "Node.js",
+            "MongoDB"
+          ],
+          "points": [
+            "Delivered AI-driven exam prep platform with adaptive tests and analytics.",
+            "Improved Node.js APIs and MongoDB queries, boosting response speed by ~40–60%.",
+            "Enabled real-time performance tracking to increase user engagement."
+          ],
+          "period": "2024–2025"
+        },
+        {
+          "title": "Avola App",
+          "desc": "Production-grade MERN application",
+          "labels": [
+            "MERN"
+          ],
+          "points": [
+            "Developed a production-grade MERN application with active users.",
+            "Managed API design, authentication, and performance tuning.",
+            "Worked with product and design teams during active development."
+          ],
+          "period": "2025–2026"
+        },
+        {
+          "title": "Company Product — Collegemate",
+          "desc": "Live company product",
+          "labels": [],
+          "points": [
+            "Developed core modules for a live company product used by real users.",
+            "Integrated backend APIs with frontend components for reliable data flow.",
+            "Ensured scalability, data consistency, and maintainable code."
+          ],
+          "period": "2024–2025"
+        },
+        {
+          "title": "Reho UPVC — Admin Panel",
+          "desc": "Admin dashboard",
+          "labels": [
+            "React",
+            "Node.js"
+          ],
+          "points": [
+            "Developed an admin dashboard using React and Node.js.",
+            "Established role-based access control and secure API integration.",
+            "Improved database queries and streamlined admin workflows."
+          ],
+          "period": "2025–2026"
+        },
+        {
+          "title": "SpaceMaster.io — MERN Full Stack Project",
+          "desc": "Public website and admin dashboard",
+          "labels": [
+            "MERN",
+            "REST APIs",
+            "MongoDB"
+          ],
+          "points": [
+            "Engineered end-to-end MERN application with public website and admin dashboard.",
+            "Integrated secure REST APIs and optimized MongoDB queries."
+          ],
+          "period": "2024"
+        }
+      ],
+      "revealElements": 19,
+      "revealHidden": 0,
+      "images": 0,
+      "bgImagesUrl": 0,
+      "links": [
+        "#main",
+        "#top",
+        "mailto:pushpalatha6000@gmail.com",
+        "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+        "https://github.com/pushpalathan01",
+        "#projects",
+        "mailto:pushpalatha6000@gmail.com",
+        "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+        "https://github.com/pushpalathan01",
+        "#top"
+      ],
+      "overflowX": false,
+      "fonts": {
+        "body": "\"Inter Variable\"",
+        "mono": "\"JetBrains Mono Variable\"",
+        "loaded": [
+          "Inter Variable U+0-FF, U+13",
+          "JetBrains Mono Variable U+0-FF, U+13"
+        ]
+      },
+      "nameOneLine": true,
+      "enterAnimation": "enter",
+      "meshAnimation": "spin",
+      "heroHeight": 1606,
+      "vh": 640,
+      "paused": true,
+      "revealHiddenBeforeScroll": 19
+    },
+    "hydrated": true,
+    "console": [],
+    "requests": [
+      "http://localhost:4173/",
+      "http://localhost:4173/assets/index-Cpy342E-.js",
+      "http://localhost:4173/assets/index-DbmKu4cg.css",
+      "http://localhost:4173/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "http://localhost:4173/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+    ],
+    "thirdParty": [],
+    "contrast": {
+      "checked": 142,
+      "lowest": [
+        {
+          "text": "Degree",
+          "ratio": 5.37
+        },
+        {
+          "text": "Courses",
+          "ratio": 5.37
+        },
+        {
+          "text": "Email",
+          "ratio": 5.37
+        },
+        {
+          "text": "Selected projects",
+          "ratio": 5.64
+        },
+        {
+          "text": "Experience",
+          "ratio": 5.9
+        }
+      ]
+    }
+  },
+  "hover": {
+    "transform": "matrix3d(0.99961, 0.000891652, -0.0279074, 2.53704e-05, 0, 0.99949, 0.0319341, -2.9031e-05, 0.0279216, -0.0319216, 0.9991, -0.000908273, 0, 0, 0, 1)",
+    "tx": "1.83deg",
+    "ty": "1.60deg",
+    "edge": "rgba(76, 141, 255, 0.65) 0px 0px 0px 1px inset, rgba(76, 141, 255, 0.55) 0px 30px 70px -30px",
+    "glow": true,
+    "compLift": "40px"
+  },
+  "reducedMotion": {
+    "htmlLang": "en",
+    "jsClass": true,
+    "h1": [
+      "Pushpalatha N"
+    ],
+    "landmarks": {
+      "header": 1,
+      "main": 1,
+      "footer": 1
+    },
+    "firstFocusable": "Skip to content",
+    "skipTarget": true,
+    "roles": [
+      "Full Stack Developer|",
+      "MERN Stack Developer|",
+      "Software Engineer",
+      "Full Stack Developer|",
+      "MERN Stack Developer|",
+      "Software Engineer"
+    ],
+    "highlights": [
+      "3 years",
+      "8+ enterprise-scale MERN applications",
+      "30–40% faster responses"
+    ],
+    "glance": [
+      "Experience: 3 years",
+      "Last role: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+      "Core stack: React, Node.js, Express, MongoDB",
+      "Education: BCA, CGPA 9.4"
+    ],
+    "projectHeader": [
+      "02 · Selected projects",
+      "Selected Projects",
+      "6 projects · 2023–2026"
+    ],
+    "cards": [
+      {
+        "title": "Kolar Nirmithi Kendra",
+        "desc": "Full-stack MERN application",
+        "labels": [
+          "MERN",
+          "MongoDB",
+          "React"
+        ],
+        "points": [
+          "Developed full-stack MERN application, improving operational efficiency by ~35%.",
+          "Enhanced MongoDB queries, cutting data retrieval time by ~40%.",
+          "Strengthened frontend performance through reusable React components."
+        ],
+        "period": "2023–2024"
+      },
+      {
+        "title": "ExamGPT",
+        "desc": "AI-driven exam prep platform",
+        "labels": [
+          "Node.js",
+          "MongoDB"
+        ],
+        "points": [
+          "Delivered AI-driven exam prep platform with adaptive tests and analytics.",
+          "Improved Node.js APIs and MongoDB queries, boosting response speed by ~40–60%.",
+          "Enabled real-time performance tracking to increase user engagement."
+        ],
+        "period": "2024–2025"
+      },
+      {
+        "title": "Avola App",
+        "desc": "Production-grade MERN application",
+        "labels": [
+          "MERN"
+        ],
+        "points": [
+          "Developed a production-grade MERN application with active users.",
+          "Managed API design, authentication, and performance tuning.",
+          "Worked with product and design teams during active development."
+        ],
+        "period": "2025–2026"
+      },
+      {
+        "title": "Company Product — Collegemate",
+        "desc": "Live company product",
+        "labels": [],
+        "points": [
+          "Developed core modules for a live company product used by real users.",
+          "Integrated backend APIs with frontend components for reliable data flow.",
+          "Ensured scalability, data consistency, and maintainable code."
+        ],
+        "period": "2024–2025"
+      },
+      {
+        "title": "Reho UPVC — Admin Panel",
+        "desc": "Admin dashboard",
+        "labels": [
+          "React",
+          "Node.js"
+        ],
+        "points": [
+          "Developed an admin dashboard using React and Node.js.",
+          "Established role-based access control and secure API integration.",
+          "Improved database queries and streamlined admin workflows."
+        ],
+        "period": "2025–2026"
+      },
+      {
+        "title": "SpaceMaster.io — MERN Full Stack Project",
+        "desc": "Public website and admin dashboard",
+        "labels": [
+          "MERN",
+          "REST APIs",
+          "MongoDB"
+        ],
+        "points": [
+          "Engineered end-to-end MERN application with public website and admin dashboard.",
+          "Integrated secure REST APIs and optimized MongoDB queries."
+        ],
+        "period": "2024"
+      }
+    ],
+    "revealElements": 19,
+    "revealHidden": 0,
+    "images": 0,
+    "bgImagesUrl": 0,
+    "links": [
+      "#main",
+      "#top",
+      "mailto:pushpalatha6000@gmail.com",
+      "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+      "https://github.com/pushpalathan01",
+      "#projects",
+      "mailto:pushpalatha6000@gmail.com",
+      "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+      "https://github.com/pushpalathan01",
+      "#top"
+    ],
+    "overflowX": false,
+    "fonts": {
+      "body": "\"Inter Variable\"",
+      "mono": "\"JetBrains Mono Variable\"",
+      "loaded": [
+        "Inter Variable U+0-FF, U+13",
+        "JetBrains Mono Variable U+0-FF, U+13"
+      ]
+    },
+    "nameOneLine": true,
+    "enterAnimation": "none",
+    "meshAnimation": "none",
+    "heroHeight": 900,
+    "vh": 900,
+    "paused": false
+  },
+  "reducedMotionHover": {
+    "transform": "none",
+    "edge": "rgba(76, 141, 255, 0.65) 0px 0px 0px 1px inset",
+    "glow": false,
+    "compLift": "none"
+  },
+  "reducedMotionConsole": [],
+  "print": {
+    "hidden": 0,
+    "object": "none",
+    "comps": "none,none,none,none,none,none",
+    "highlights": "rgb(0, 0, 0)/static rgb(0, 0, 0)/static rgb(0, 0, 0)/static",
+    "bodyBg": "rgb(255, 255, 255)",
+    "h1Color": "rgb(0, 0, 0)"
+  },
+  "ax": [
+    "banner: ",
+    "main: ",
+    "contentinfo: ",
+    "region: Pushpalatha N",
+    "region: Selected Projects",
+    "region: Experience",
+    "region: Skills",
+    "region: Education",
+    "region: Contact",
+    "heading: Pushpalatha N",
+    "region: AT A GLANCE",
+    "heading: AT A GLANCE",
+    "heading: Selected Projects",
+    "heading: Experience",
+    "heading: Full Stack Engineer",
+    "heading: Skills",
+    "heading: Education",
+    "heading: Bachelor of Computer Applications (BCA)",
+    "heading: COURSES",
+    "heading: Contact",
+    "article: Kolar Nirmithi Kendra",
+    "article: ExamGPT",
+    "article: Avola App",
+    "article: Company Product — Collegemate",
+    "article: Reho UPVC — Admin Panel",
+    "article: SpaceMaster.io — MERN Full Stack Project",
+    "heading: FRONTEND",
+    "heading: BACKEND",
+    "heading: DATABASE",
+    "heading: DEVOPS & TOOLS",
+    "heading: Kolar Nirmithi Kendra",
+    "heading: ExamGPT",
+    "heading: Avola App",
+    "heading: Company Product — Collegemate",
+    "heading: Reho UPVC — Admin Panel",
+    "heading: SpaceMaster.io — MERN Full Stack Project"
+  ],
+  "saturatedHues": [
+    "215:contact-floor absolute inset-x",
+    "218:roles__sep mx-[0.55em] hidden ",
+    "220:border-t border-line",
+    "222:pprev relative isolate h-[260p"
+  ],
+  "hero-1024": {
+    "hero": 829,
+    "vh": 768,
+    "overflow": false
+  },
+  "hero-1920": {
+    "hero": 1080,
+    "vh": 1080,
+    "overflow": false
+  },
+  "tiltAtCorner": {
+    "tx": "-2.21deg",
+    "ty": "3.97deg"
+  },
+  "pausedWhenHeroOffScreen": true,
+  "runningWhenHeroOnScreen": true
+}

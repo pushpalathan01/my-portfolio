@@ -1,0 +1,65 @@
+{
+  "375": {
+    "focusableInDomOrder": [
+      "Skip to content",
+      "PN",
+      "Back to top"
+    ],
+    "tabOrder": [
+      {
+        "name": "Skip to content",
+        "outline": "solid 2px rgb(94, 225, 240)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "PN",
+        "outline": "solid 2px rgb(94, 225, 240)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Back to top",
+        "outline": "solid 2px rgb(94, 225, 240)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Skip to content",
+        "outline": "solid 2px rgb(94, 225, 240)",
+        "visible": true,
+        "focusVisible": true
+      }
+    ],
+    "skipLinkMovesFocusTo": "main"
+  },
+  "1440": {
+    "focusableInDomOrder": [
+      "Skip to content",
+      "PN",
+      "Back to top"
+    ],
+    "tabOrder": [
+      {
+        "name": "Skip to content",
+        "outline": "solid 2px rgb(94, 225, 240)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "PN",
+        "outline": "solid 2px rgb(94, 225, 240)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Back to top",
+        "outline": "solid 2px rgb(94, 225, 240)",
+        "visible": true,
+        "focusVisible": true
+      },
+      null
+    ],
+    "skipLinkMovesFocusTo": "main"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "320": {
+    "order": [
+      "top",
+      "projects",
+      "experience",
+      "contact"
+    ],
+    "h2": "Experience",
+    "rule": "03 · Experience",
+    "title": "Full Stack Engineer",
+    "h3": "H3",
+    "employer": "Streakify Technologies Pvt Ltd",
+    "location": "Bangalore, Karnataka, IN",
+    "dates": "2023–2026",
+    "points": [
+      "Developed and maintained 8+ enterprise-scale MERN applications with full frontend and backend ownership.",
+      "Built reusable React components using Hooks and Context API, improving UI consistency and development speed.",
+      "Designed and implemented RESTful APIs using Node.js and Express.js.",
+      "Modeled MongoDB schemas and optimized queries and aggregation pipelines, improving response times by 30–40%.",
+      "Implemented JWT and OAuth-based authentication and authorization.",
+      "Integrated frontend and backend systems for seamless data flow.",
+      "Set up CI/CD pipelines using GitHub Actions and CircleCI.",
+      "Collaborated with designers, product managers, and QA teams to deliver production-ready features."
+    ],
+    "emphasised": [
+      [
+        "8+",
+        "rgb(125, 179, 255)",
+        "700"
+      ],
+      [
+        "30–40%",
+        "rgb(125, 179, 255)",
+        "700"
+      ]
+    ],
+    "datesAboveTitle": true,
+    "pageHasPresent": false,
+    "sectionCurrent": false,
+    "overflowX": false,
+    "contrast": {
+      "muted": 7.3,
+      "metric": 8.71,
+      "location": 7.3,
+      "pill": 7.72
+    },
+    "visibleAfterScroll": true
+  },
+  "375": {
+    "order": [
+      "top",
+      "projects",
+      "experience",
+      "contact"
+    ],
+    "h2": "Experience",
+    "rule": "03 · Experience",
+    "title": "Full Stack Engineer",
+    "h3": "H3",
+    "employer": "Streakify Technologies Pvt Ltd",
+    "location": "Bangalore, Karnataka, IN",
+    "dates": "2023–2026",
+    "points": [
+      "Developed and maintained 8+ enterprise-scale MERN applications with full frontend and backend ownership.",
+      "Built reusable React components using Hooks and Context API, improving UI consistency and development speed.",
+      "Designed and implemented RESTful APIs using Node.js and Express.js.",
+      "Modeled MongoDB schemas and optimized queries and aggregation pipelines, improving response times by 30–40%.",
+      "Implemented JWT and OAuth-based authentication and authorization.",
+      "Integrated frontend and backend systems for seamless data flow.",
+      "Set up CI/CD pipelines using GitHub Actions and CircleCI.",
+      "Collaborated with designers, product managers, and QA teams to deliver production-ready features."
+    ],
+    "emphasised": [
+      [
+        "8+",
+        "rgb(125, 179, 255)",
+        "700"
+      ],
+      [
+        "30–40%",
+        "rgb(125, 179, 255)",
+        "700"
+      ]
+    ],
+    "datesAboveTitle": true,
+    "pageHasPresent": false,
+    "sectionCurrent": false,
+    "overflowX": false,
+    "contrast": {
+      "muted": 7.3,
+      "metric": 8.71,
+      "location": 7.3,
+      "pill": 7.72
+    },
+    "visibleAfterScroll": true
+  },
+  "768": {
+    "order": [
+      "top",
+      "projects",
+      "experience",
+      "contact"
+    ],
+    "h2": "Experience",
+    "rule": "03 · Experience",
+    "title": "Full Stack Engineer",
+    "h3": "H3",
+    "employer": "Streakify Technologies Pvt Ltd",
+    "location": "Bangalore, Karnataka, IN",
+    "dates": "2023–2026",
+    "points": [
+      "Developed and maintained 8+ enterprise-scale MERN applications with full frontend and backend ownership.",
+      "Built reusable React components using Hooks and Context API, improving UI consistency and development speed.",
+      "Designed and implemented RESTful APIs using Node.js and Express.js.",
+      "Modeled MongoDB schemas and optimized queries and aggregation pipelines, improving response times by 30–40%.",
+      "Implemented JWT and OAuth-based authentication and authorization.",
+      "Integrated frontend and backend systems for seamless data flow.",
+      "Set up CI/CD pipelines using GitHub Actions and CircleCI.",
+      "Collaborated with designers, product managers, and QA teams to deliver production-ready features."
+    ],
+    "emphasised": [
+      [
+        "8+",
+        "rgb(125, 179, 255)",
+        "700"
+      ],
+      [
+        "30–40%",
+        "rgb(125, 179, 255)",
+        "700"
+      ]
+    ],
+    "datesAboveTitle": true,
+    "pageHasPresent": false,
+    "sectionCurrent": false,
+    "overflowX": false,
+    "contrast": {
+      "muted": 7.3,
+      "metric": 8.71,
+      "location": 7.3,
+      "pill": 7.72
+    },
+    "visibleAfterScroll": true
+  },
+  "1440": {
+    "order": [
+      "top",
+      "projects",
+      "experience",
+      "contact"
+    ],
+    "h2": "Experience",
+    "rule": "03 · Experience",
+    "title": "Full Stack Engineer",
+    "h3": "H3",
+    "employer": "Streakify Technologies Pvt Ltd",
+    "location": "Bangalore, Karnataka, IN",
+    "dates": "2023–2026",
+    "points": [
+      "Developed and maintained 8+ enterprise-scale MERN applications with full frontend and backend ownership.",
+      "Built reusable React components using Hooks and Context API, improving UI consistency and development speed.",
+      "Designed and implemented RESTful APIs using Node.js and Express.js.",
+      "Modeled MongoDB schemas and optimized queries and aggregation pipelines, improving response times by 30–40%.",
+      "Implemented JWT and OAuth-based authentication and authorization.",
+      "Integrated frontend and backend systems for seamless data flow.",
+      "Set up CI/CD pipelines using GitHub Actions and CircleCI.",
+      "Collaborated with designers, product managers, and QA teams to deliver production-ready features."
+    ],
+    "emphasised": [
+      [
+        "8+",
+        "rgb(125, 179, 255)",
+        "700"
+      ],
+      [
+        "30–40%",
+        "rgb(125, 179, 255)",
+        "700"
+      ]
+    ],
+    "datesAboveTitle": true,
+    "pageHasPresent": false,
+    "sectionCurrent": false,
+    "overflowX": false,
+    "contrast": {
+      "muted": 7.3,
+      "metric": 8.71,
+      "location": 7.3,
+      "pill": 7.72
+    },
+    "visibleAfterScroll": true
+  },
+  "noJs": {
+    "js": false,
+    "hidden": 0,
+    "points": 8
+  },
+  "reducedMotion": {
+    "hidden": 0
+  },
+  "print": {
+    "color": "rgb(0, 0, 0)",
+    "metric": "rgb(0, 0, 0)",
+    "panelBg": "rgb(255, 255, 255)",
+    "hidden": "block"
+  }
+}

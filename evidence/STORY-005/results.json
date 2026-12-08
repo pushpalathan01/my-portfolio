@@ -1,0 +1,387 @@
+{
+  "320": {
+    "order": [
+      "top",
+      "projects",
+      "experience",
+      "skills",
+      "contact"
+    ],
+    "h2": "Skills",
+    "rule": "04 · Skills",
+    "groups": [
+      {
+        "name": "Frontend",
+        "items": [
+          "React.js (Hooks, Context API)",
+          "Redux",
+          "JavaScript ES6+",
+          "HTML5",
+          "CSS3",
+          "Bootstrap",
+          "Tailwind CSS",
+          "PrimeReact",
+          "Next.js",
+          "React Native (Expo)"
+        ]
+      },
+      {
+        "name": "Backend",
+        "items": [
+          "Node.js",
+          "Express.js",
+          "RESTful APIs",
+          "JWT & OAuth authentication",
+          "GraphQL",
+          "Third-party API integration"
+        ]
+      },
+      {
+        "name": "Database",
+        "items": [
+          "MongoDB",
+          "Mongoose",
+          "Aggregation Pipelines",
+          "Schema Design",
+          "MySQL"
+        ]
+      },
+      {
+        "name": "DevOps & Tools",
+        "items": [
+          "Git",
+          "GitHub",
+          "CI/CD (GitHub Actions, CircleCI)",
+          "AWS (EC2, S3, Lambda)",
+          "Postman",
+          "Jest"
+        ]
+      }
+    ],
+    "columns": 1,
+    "rows": 4,
+    "proficiency": {
+      "elements": 0,
+      "text": false
+    },
+    "overflowX": false,
+    "chipOverflow": [],
+    "contrast": {
+      "chip": 15.53,
+      "heading": 8.71
+    },
+    "visibleAfterScroll": true
+  },
+  "375": {
+    "order": [
+      "top",
+      "projects",
+      "experience",
+      "skills",
+      "contact"
+    ],
+    "h2": "Skills",
+    "rule": "04 · Skills",
+    "groups": [
+      {
+        "name": "Frontend",
+        "items": [
+          "React.js (Hooks, Context API)",
+          "Redux",
+          "JavaScript ES6+",
+          "HTML5",
+          "CSS3",
+          "Bootstrap",
+          "Tailwind CSS",
+          "PrimeReact",
+          "Next.js",
+          "React Native (Expo)"
+        ]
+      },
+      {
+        "name": "Backend",
+        "items": [
+          "Node.js",
+          "Express.js",
+          "RESTful APIs",
+          "JWT & OAuth authentication",
+          "GraphQL",
+          "Third-party API integration"
+        ]
+      },
+      {
+        "name": "Database",
+        "items": [
+          "MongoDB",
+          "Mongoose",
+          "Aggregation Pipelines",
+          "Schema Design",
+          "MySQL"
+        ]
+      },
+      {
+        "name": "DevOps & Tools",
+        "items": [
+          "Git",
+          "GitHub",
+          "CI/CD (GitHub Actions, CircleCI)",
+          "AWS (EC2, S3, Lambda)",
+          "Postman",
+          "Jest"
+        ]
+      }
+    ],
+    "columns": 1,
+    "rows": 4,
+    "proficiency": {
+      "elements": 0,
+      "text": false
+    },
+    "overflowX": false,
+    "chipOverflow": [],
+    "contrast": {
+      "chip": 15.53,
+      "heading": 8.71
+    },
+    "visibleAfterScroll": true
+  },
+  "768": {
+    "order": [
+      "top",
+      "projects",
+      "experience",
+      "skills",
+      "contact"
+    ],
+    "h2": "Skills",
+    "rule": "04 · Skills",
+    "groups": [
+      {
+        "name": "Frontend",
+        "items": [
+          "React.js (Hooks, Context API)",
+          "Redux",
+          "JavaScript ES6+",
+          "HTML5",
+          "CSS3",
+          "Bootstrap",
+          "Tailwind CSS",
+          "PrimeReact",
+          "Next.js",
+          "React Native (Expo)"
+        ]
+      },
+      {
+        "name": "Backend",
+        "items": [
+          "Node.js",
+          "Express.js",
+          "RESTful APIs",
+          "JWT & OAuth authentication",
+          "GraphQL",
+          "Third-party API integration"
+        ]
+      },
+      {
+        "name": "Database",
+        "items": [
+          "MongoDB",
+          "Mongoose",
+          "Aggregation Pipelines",
+          "Schema Design",
+          "MySQL"
+        ]
+      },
+      {
+        "name": "DevOps & Tools",
+        "items": [
+          "Git",
+          "GitHub",
+          "CI/CD (GitHub Actions, CircleCI)",
+          "AWS (EC2, S3, Lambda)",
+          "Postman",
+          "Jest"
+        ]
+      }
+    ],
+    "columns": 2,
+    "rows": 2,
+    "proficiency": {
+      "elements": 0,
+      "text": false
+    },
+    "overflowX": false,
+    "chipOverflow": [],
+    "contrast": {
+      "chip": 15.53,
+      "heading": 8.71
+    },
+    "visibleAfterScroll": true
+  },
+  "1024": {
+    "order": [
+      "top",
+      "projects",
+      "experience",
+      "skills",
+      "contact"
+    ],
+    "h2": "Skills",
+    "rule": "04 · Skills",
+    "groups": [
+      {
+        "name": "Frontend",
+        "items": [
+          "React.js (Hooks, Context API)",
+          "Redux",
+          "JavaScript ES6+",
+          "HTML5",
+          "CSS3",
+          "Bootstrap",
+          "Tailwind CSS",
+          "PrimeReact",
+          "Next.js",
+          "React Native (Expo)"
+        ]
+      },
+      {
+        "name": "Backend",
+        "items": [
+          "Node.js",
+          "Express.js",
+          "RESTful APIs",
+          "JWT & OAuth authentication",
+          "GraphQL",
+          "Third-party API integration"
+        ]
+      },
+      {
+        "name": "Database",
+        "items": [
+          "MongoDB",
+          "Mongoose",
+          "Aggregation Pipelines",
+          "Schema Design",
+          "MySQL"
+        ]
+      },
+      {
+        "name": "DevOps & Tools",
+        "items": [
+          "Git",
+          "GitHub",
+          "CI/CD (GitHub Actions, CircleCI)",
+          "AWS (EC2, S3, Lambda)",
+          "Postman",
+          "Jest"
+        ]
+      }
+    ],
+    "columns": 2,
+    "rows": 2,
+    "proficiency": {
+      "elements": 0,
+      "text": false
+    },
+    "overflowX": false,
+    "chipOverflow": [],
+    "contrast": {
+      "chip": 15.53,
+      "heading": 8.71
+    },
+    "visibleAfterScroll": true
+  },
+  "1440": {
+    "order": [
+      "top",
+      "projects",
+      "experience",
+      "skills",
+      "contact"
+    ],
+    "h2": "Skills",
+    "rule": "04 · Skills",
+    "groups": [
+      {
+        "name": "Frontend",
+        "items": [
+          "React.js (Hooks, Context API)",
+          "Redux",
+          "JavaScript ES6+",
+          "HTML5",
+          "CSS3",
+          "Bootstrap",
+          "Tailwind CSS",
+          "PrimeReact",
+          "Next.js",
+          "React Native (Expo)"
+        ]
+      },
+      {
+        "name": "Backend",
+        "items": [
+          "Node.js",
+          "Express.js",
+          "RESTful APIs",
+          "JWT & OAuth authentication",
+          "GraphQL",
+          "Third-party API integration"
+        ]
+      },
+      {
+        "name": "Database",
+        "items": [
+          "MongoDB",
+          "Mongoose",
+          "Aggregation Pipelines",
+          "Schema Design",
+          "MySQL"
+        ]
+      },
+      {
+        "name": "DevOps & Tools",
+        "items": [
+          "Git",
+          "GitHub",
+          "CI/CD (GitHub Actions, CircleCI)",
+          "AWS (EC2, S3, Lambda)",
+          "Postman",
+          "Jest"
+        ]
+      }
+    ],
+    "columns": 4,
+    "rows": 1,
+    "proficiency": {
+      "elements": 0,
+      "text": false
+    },
+    "overflowX": false,
+    "chipOverflow": [],
+    "contrast": {
+      "chip": 15.53,
+      "heading": 8.71
+    },
+    "visibleAfterScroll": true
+  },
+  "noJs": {
+    "js": false,
+    "hidden": 0,
+    "points": 0
+  },
+  "reducedMotion": {
+    "hidden": 0
+  },
+  "print": {
+    "chip": "rgb(0, 0, 0)",
+    "heading": "rgb(0, 0, 0)",
+    "panelBg": "rgb(255, 255, 255)",
+    "display": "block"
+  },
+  "hover": {
+    "before": "rgba(0, 0, 0, 0)",
+    "after": "oklab(0.657815 -0.0292995 -0.17981 / 0.1)",
+    "transform": "none",
+    "color": "rgb(255, 255, 255)"
+  }
+}

@@ -1,0 +1,386 @@
+/* =========================================================================
+   Pushpalatha N, portfolio. DESIGN.md §12D "Navy and electric blue" (Q19–Q22).
+   One accent hue. 3D is CSS transforms only (no WebGL, no extra dependencies).
+   Fonts are self-hosted (Q17). Motion respects prefers-reduced-motion.
+   Print is black on white.
+   ========================================================================= */
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/jetbrains-mono";
+@import "tailwindcss";
+
+@theme {
+  /* Type (Q17) */
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Colour (DESIGN.md §12D, Q19). Contrast on ink-800, the lightest surface. */
+  --color-ink-950: #070b14;
+  --color-ink-900: #0b1220;
+  --color-ink-800: #0f1729;
+  --color-line: rgb(148 163 184 / 0.12);
+  --color-line-strong: rgb(148 163 184 / 0.22);
+  --color-fg: #e6eaf2;          /* 14.8:1 */
+  --color-fg-muted: #94a3b8;    /*  7.0:1 */
+  --color-fg-dim: #7c8aa3;      /*  5.1:1 */
+  --color-accent: #4c8dff;      /*  5.6:1; navy text on it 6.2:1 */
+  --color-accent-text: #7db3ff; /*  8.3:1, small accent text and CV figures */
+
+  /* Radius: buttons / chips & panels / cards */
+  --radius-btn: 10px;
+  --radius-panel: 14px;
+  --radius-card: 20px;
+
+  /* Motion */
+  --ease-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --duration-press: 150ms;
+  --duration-hover: 250ms;
+  --duration-reveal: 450ms;
+  --duration-drift: 600ms;
+}
+
+/* ---------- Base ---------- */
+@layer base {
+  html {
+    background: var(--color-ink-950);
+    color: var(--color-fg);
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    /* Top-bar height: two rows on phones (links strip), one row from 768 px (STORY-007). */
+    --header-h: 7rem;
+    scroll-padding-top: calc(var(--header-h) + 1rem);
+  }
+  @media (min-width: 48rem) {
+    html { --header-h: 4rem; }
+  }
+  /* Without JavaScript the bar never learns it has scrolled, so it is always solid. */
+  html:not(.js) .site-header {
+    background: rgb(15 23 41 / 0.94);
+    border-color: var(--color-line);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+  body {
+    font-family: var(--font-sans);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent-text);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  ::selection { background: rgb(76 141 255 / 0.35); color: #fff; }
+}
+
+/* ---------- Components ---------- */
+@layer components {
+  /* Metadata style: dates, locations, labels */
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  /* Blueprint grid behind the hero, fading out (the "dashboard" texture) */
+  .blueprint {
+    background-image:
+      linear-gradient(var(--color-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--color-line) 1px, transparent 1px);
+    background-size: 56px 56px;
+    -webkit-mask-image: radial-gradient(ellipse 80% 70% at 70% 35%, #000 20%, transparent 75%);
+    mask-image: radial-gradient(ellipse 80% 70% at 70% 35%, #000 20%, transparent 75%);
+  }
+  .accent-glow { background: radial-gradient(circle, rgb(76 141 255 / 0.22), transparent 62%); }
+
+  /* Hero entrance: fade + 12 px rise in sequence. Pure CSS, so prerendered content
+     always ends fully visible. */
+  .enter { animation: enter var(--duration-drift) var(--ease-soft) both; animation-delay: calc(var(--i, 0) * 60ms); }
+
+  /* ----- 3D hero object (Q20): abstract stack of translucent planes ----- */
+  .hero-object { perspective: 1400px; }
+  .hero-object__tilt {
+    position: absolute; left: 50%; top: 50%;
+    width: 300px; height: 300px; margin: -170px 0 0 -150px;
+    transform-style: preserve-3d;
+    transform: rotateX(var(--rx, 58deg)) rotateZ(var(--rz, -40deg)) scale(var(--scale, 1));
+    transition: transform var(--duration-drift) var(--ease-soft);
+  }
+  .hero-object__spin { position: absolute; inset: 0; transform-style: preserve-3d; }
+  .plane {
+    position: absolute; inset: 0; border-radius: 22px;
+    transform: translateZ(var(--z));
+    background:
+      linear-gradient(135deg, rgb(76 141 255 / var(--a)), rgb(76 141 255 / 0.02)),
+      repeating-linear-gradient(0deg, transparent 0 29px, rgb(125 179 255 / 0.14) 29px 30px),
+      repeating-linear-gradient(90deg, transparent 0 29px, rgb(125 179 255 / 0.14) 29px 30px);
+    box-shadow: inset 0 0 0 1px rgb(125 179 255 / 0.55), 0 0 40px rgb(76 141 255 / 0.15);
+  }
+  .plane:nth-child(1) { --z: 0px; --a: 0.1; }
+  .plane:nth-child(2) { --z: 70px; --a: 0.16; }
+  .plane:nth-child(3) { --z: 140px; --a: 0.26; }
+  .plane:nth-child(3)::after {
+    content: ""; position: absolute; inset: 34%; border-radius: 12px;
+    box-shadow: inset 0 0 0 1.5px var(--color-accent-text); background: rgb(76 141 255 / 0.25);
+  }
+  .node {
+    position: absolute; width: 10px; height: 10px; border-radius: 50%; background: #fff;
+    box-shadow: 0 0 14px 4px rgb(76 141 255 / 0.7);
+    transform: translateZ(var(--z));
+  }
+
+  /* Highlights: floating glass tiles on desktop, chips below */
+  .highlight {
+    background: rgb(15 23 41 / 0.72);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    box-shadow: inset 0 0 0 1px var(--color-line-strong), 0 20px 40px -20px rgb(0 0 0 / 0.8);
+  }
+
+  /* ----- Project card (Q21) ----- */
+  .pcard {
+    box-shadow: inset 0 0 0 1px var(--color-line);
+    transform: perspective(1100px) rotateX(var(--tx, 0deg)) rotateY(var(--ty, 0deg));
+  }
+  .pprev {
+    perspective: 900px;
+    background:
+      radial-gradient(70% 90% at 75% 20%, rgb(76 141 255 / 0.28), transparent 60%),
+      linear-gradient(180deg, #0e1830, #0a1222);
+  }
+  /* Perspective floor grid */
+  .pprev::before {
+    content: ""; position: absolute; left: -40%; right: -40%; bottom: -60%; height: 140%;
+    background-image:
+      linear-gradient(rgb(125 179 255 / 0.16) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(125 179 255 / 0.16) 1px, transparent 1px);
+    background-size: 40px 40px;
+    transform: rotateX(68deg); transform-origin: bottom;
+    -webkit-mask-image: linear-gradient(transparent, #000 60%);
+    mask-image: linear-gradient(transparent, #000 60%);
+  }
+  .comp { position: absolute; left: 50%; top: 56%; }
+  .comp, .comp * { transform-style: preserve-3d; }
+
+  /* P1: stacked isometric tiles with a glowing block */
+  .comp--1 { width: 150px; height: 150px; margin: -75px 0 0 -75px; transform: translateZ(var(--lift, 0px)) rotateX(60deg) rotateZ(-42deg); }
+  .comp--1 > span { position: absolute; inset: 0; border-radius: 16px; box-shadow: inset 0 0 0 1px rgb(125 179 255 / 0.7); background: rgb(76 141 255 / var(--a)); transform: translateZ(calc(var(--z) * var(--spread, 1))); }
+  .comp--1 > span:nth-child(1) { --z: 0px; --a: 0.08; }
+  .comp--1 > span:nth-child(2) { --z: 36px; --a: 0.14; }
+  .comp--1 > span:nth-child(3) { --z: 72px; --a: 0.24; }
+  .comp--1 > span:nth-child(3)::after { content: ""; position: absolute; left: 22%; top: 22%; width: 34px; height: 34px; border-radius: 8px; background: var(--color-accent); box-shadow: 0 0 24px rgb(76 141 255 / 0.9); }
+
+  /* P2: tilted orbit rings with nodes around a glowing core */
+  .comp--2 { width: 190px; height: 190px; margin: -95px 0 0 -95px; transform: translateZ(var(--lift, 0px)) rotateX(64deg) rotateZ(10deg); }
+  .comp--2 > span { position: absolute; border-radius: 50%; box-shadow: inset 0 0 0 1.5px rgb(125 179 255 / 0.65); }
+  .comp--2 > span:nth-child(1) { inset: 0; }
+  .comp--2 > span:nth-child(2) { inset: 28px; transform: rotateY(calc(28deg * var(--spread, 1))); }
+  .comp--2 > span:nth-child(3) { inset: 62px; background: radial-gradient(circle, rgb(76 141 255 / 0.75), rgb(76 141 255 / 0.1) 70%); box-shadow: 0 0 40px rgb(76 141 255 / 0.6); transform: translateZ(20px); }
+  .comp--2 > i { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: #fff; box-shadow: 0 0 14px 4px rgb(76 141 255 / 0.8); }
+
+  /* P3: cluster of floating wireframe cubes */
+  .comp--3 { width: 0; height: 0; transform: translateZ(var(--lift, 0px)) rotateX(-24deg) rotateY(38deg); }
+  .cube { position: absolute; width: var(--s); height: var(--s); transform: translate3d(var(--x), var(--y), calc(var(--d) * var(--spread, 1))); }
+  .cube > span { position: absolute; inset: 0; box-shadow: inset 0 0 0 1px rgb(125 179 255 / 0.7); background: rgb(76 141 255 / 0.08); }
+  .cube > span:nth-child(1) { transform: translateZ(calc(var(--s) / 2)); background: rgb(76 141 255 / 0.18); }
+  .cube > span:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--s) / 2)); }
+  .cube > span:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--s) / 2)); }
+  .cube > span:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--s) / 2)); }
+  .cube > span:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--s) / 2)); background: rgb(76 141 255 / 0.28); }
+  .cube > span:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--s) / 2)); }
+
+  /* P4: isometric lattice of hexagonal prisms */
+  .comp--4 { width: 210px; height: 180px; margin: -90px 0 0 -105px; transform: translateZ(var(--lift, 0px)) rotateX(58deg) rotateZ(-30deg); }
+  .hex { position: absolute; width: 56px; height: 64px; left: var(--x); top: var(--y); }
+  .hex > span { position: absolute; inset: 0; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+  .hex > span:nth-child(1) { background: rgb(125 179 255 / 0.35); }
+  .hex > span:nth-child(2) { background: rgb(76 141 255 / var(--a, 0.3)); transform: translateZ(calc(var(--h) * var(--spread, 1))); }
+
+  /* P5: nested square frames rotated in depth */
+  .comp--5 { width: 170px; height: 170px; margin: -85px 0 0 -85px; transform: translateZ(var(--lift, 0px)) rotateX(52deg) rotateZ(-36deg); }
+  .comp--5 > span { position: absolute; border-radius: 6px; box-shadow: inset 0 0 0 1.5px rgb(125 179 255 / var(--o)); transform: translateZ(calc(var(--z) * var(--spread, 1))) rotateZ(var(--r)); }
+  .comp--5 > span:nth-child(1) { inset: 0; --z: 0px; --r: 0deg; --o: 0.45; }
+  .comp--5 > span:nth-child(2) { inset: 22px; --z: 30px; --r: 12deg; --o: 0.6; }
+  .comp--5 > span:nth-child(3) { inset: 44px; --z: 60px; --r: 24deg; --o: 0.75; }
+  .comp--5 > span:nth-child(4) { inset: 66px; --z: 90px; --r: 36deg; --o: 1; background: rgb(76 141 255 / 0.45); box-shadow: 0 0 24px rgb(76 141 255 / 0.8); }
+
+  /* P6: a wave of dots receding in perspective */
+  .comp--6 { width: 260px; height: 160px; margin: -80px 0 0 -130px; transform: translateZ(var(--lift, 0px)) rotateX(66deg) rotateZ(-14deg); }
+  .comp--6 > i { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: var(--color-accent-text); opacity: var(--o); transform: translateZ(calc(var(--z) * var(--spread, 1))); box-shadow: 0 0 8px rgb(76 141 255 / 0.8); }
+
+  /* Shown only once main.tsx has run (STORY-002 AC5: no Copy without JavaScript) */
+  html:not(.js) .js-only { display: none !important; }
+
+  .link-underline {
+    background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+    transition: background-size var(--duration-hover) var(--ease-soft), color var(--duration-hover) var(--ease-soft);
+  }
+  .link-underline:hover { background-size: 100% 1px; color: var(--color-accent-text); }
+
+  /* Contact panel: faint perspective floor grid */
+  .contact-floor {
+    background-image:
+      linear-gradient(rgb(125 179 255 / 0.1) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(125 179 255 / 0.1) 1px, transparent 1px);
+    background-size: 48px 48px;
+    transform: perspective(700px) rotateX(62deg); transform-origin: bottom;
+    -webkit-mask-image: linear-gradient(transparent, #000 70%);
+    mask-image: linear-gradient(transparent, #000 70%);
+  }
+
+  .tag { background: rgb(76 141 255 / 0.1); box-shadow: inset 0 0 0 1px rgb(76 141 255 / 0.45); }
+  .bullet::before {
+    content: ""; position: absolute; left: 0; top: 0.62em;
+    width: 7px; height: 7px; border-radius: 2px; background: var(--color-accent);
+  }
+}
+
+@keyframes enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes spin { to { transform: rotateZ(360deg); } }
+@keyframes bob { to { transform: translateY(-8px); } }
+
+/* ---------- Continuous motion: hero only, paused off screen or in a hidden tab ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-object__spin { animation: spin 48s linear infinite; }
+  @media (min-width: 1024px) {
+    .highlight { animation: bob 7s var(--ease-soft) infinite alternate; animation-delay: calc(var(--i, 0) * -2s); }
+  }
+  [data-paused] .hero-object__spin, [data-paused] .highlight { animation-play-state: paused; }
+
+  /* Scroll reveal: hidden only after main.tsx has run (html.js), shown once in view.
+     The transition runs only on the way in, so hiding is instant. */
+  .js [data-reveal]:not([data-shown]) { opacity: 0; transform: translateY(16px); }
+  [data-reveal][data-shown] {
+    transition: opacity var(--duration-reveal) var(--ease-soft), transform var(--duration-reveal) var(--ease-soft);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .enter { animation: none; }
+}
+
+/* ---------- Buttons: lift, press, arrow nudge (motion allowed only) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .btn:hover { transform: translateY(-2px); }
+  .btn:active { transform: scale(0.98); transition-duration: var(--duration-press); }
+  .arrow-nudge { transition: transform var(--duration-hover) var(--ease-soft); }
+  .btn:hover .arrow-nudge { transform: translate(2px, -2px); }
+}
+
+/* ---------- Card hover ---------- */
+/* Edge colour for any hover-capable pointer (the only change under reduced motion). */
+@media (hover: hover) {
+  .pcard { transition: box-shadow var(--duration-hover) var(--ease-soft); }
+  .pcard:hover { box-shadow: inset 0 0 0 1px rgb(76 141 255 / 0.65); }
+}
+/* Tilt (≤4°, set by ProjectCard), lift and glow: fine pointers with motion allowed. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .pcard { transition: transform 450ms var(--ease-soft), box-shadow var(--duration-hover) var(--ease-soft); }
+  .pcard[data-tilting] { transition: transform 120ms linear, box-shadow var(--duration-hover) var(--ease-soft); }
+  .pcard:hover { box-shadow: inset 0 0 0 1px rgb(76 141 255 / 0.65), 0 30px 70px -30px rgb(76 141 255 / 0.55); }
+  .comp, .comp * { transition: transform var(--duration-drift) var(--ease-soft); }
+  .pcard:hover .comp { --lift: 40px; --spread: 1.35; }
+}
+/* No tilt for touch or reduced motion. */
+@media (prefers-reduced-motion: reduce), (hover: none), (pointer: coarse) {
+  .pcard { transform: none; }
+}
+
+/* ---------- Print: black on white, decoration hidden ---------- */
+/* ---------- Print (STORY-008, DESIGN.md §9 and §12D) ----------
+   A compact A4 document: black on white, no navigation, buttons, 3D visuals, animations or
+   decorative backgrounds. Header = name, roles, summary and one contact line with URLs.
+   At a glance, the hero highlights and the Contact section are not printed: every fact in them
+   is printed elsewhere (§9). Target: at most 2 A4 pages; no project card split across pages. */
+@page { size: A4; margin: 12mm 14mm; }
+@media print {
+  html { font-size: 12px; scroll-padding-top: 0; }
+  html, body { background: #fff !important; color: #000 !important; }
+  body { font-size: 9.5pt; line-height: 1.4; }
+  *, *::before, *::after { animation: none !important; transition: none !important; text-shadow: none !important; box-shadow: none !important; }
+  [data-reveal], .enter { opacity: 1 !important; transform: none !important; }
+  main *, main *::before, main *::after { color: #000 !important; }
+
+  /* Never printed */
+  .print-hide, .site-header, .contact-floor, .hero-object, .blueprint, .accent-glow, .comp, .pprev::before,
+  .pprev__num, .js-only, #contact, body > #root > footer { display: none !important; }
+
+  /* Plain surfaces: white, a thin grey rule instead of panels */
+  .print-plain { background: #fff !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; border: 0.5pt solid #9aa1ab !important; border-radius: 6pt !important; }
+
+  /* Sections: tight spacing; headings stay with what follows */
+  main > section { padding: 0 !important; margin: 0 0 10pt !important; }
+  main > section > div { padding-left: 0 !important; padding-right: 0 !important; max-width: none !important; }
+  main section > div > header { margin-bottom: 5pt !important; gap: 0 !important; break-after: avoid; page-break-after: avoid; }
+  .sec-rule { display: none !important; }
+  .sec-title { font-size: 13pt !important; line-height: 1.2 !important; letter-spacing: 0 !important; border-bottom: 0.75pt solid #000; padding-bottom: 2pt; }
+  .sec-meta { font-size: 8pt !important; margin-top: 1pt; }
+
+  /* Header (hero) */
+  #top { margin-top: 0 !important; padding-top: 0 !important; min-height: 0 !important; display: block !important; }
+  #top > div { padding: 0 !important; display: block !important; }
+  #top > .blueprint, #top > .accent-glow { display: none !important; }
+  .hero__eyebrow { font-size: 8pt !important; letter-spacing: 0.12em !important; }
+  .hero__name { font-size: 22pt !important; margin-top: 2pt !important; letter-spacing: -0.02em !important; line-height: 1.1 !important; }
+  .hero__roles { display: flex !important; flex-wrap: wrap; font-size: 10.5pt !important; margin-top: 3pt !important; }
+  .hero__roles .roles__sep { display: inline !important; }
+  .print-contact { font-size: 9pt; margin-top: 3pt; }
+  .print-contact a { color: #000 !important; text-decoration: none; white-space: nowrap; }
+  .hero__summary { order: 9 !important; font-size: 9.5pt !important; line-height: 1.45 !important; margin-top: 6pt !important; max-width: none !important; }
+  #top > div:last-of-type { padding-bottom: 0 !important; }
+
+  /* Projects: two columns of compact cards, never split */
+  .projects-grid { grid-template-columns: 1fr 1fr !important; gap: 6pt !important; }
+  .projects-grid > li { break-inside: avoid; page-break-inside: avoid; }
+  .pcard { transform: none !important; break-inside: avoid; page-break-inside: avoid; }
+  .pprev { height: auto !important; background: none !important; overflow: visible !important; }
+  .pprev__top { position: static !important; padding: 6pt 8pt 0 !important; font-size: 7.5pt !important; letter-spacing: 0.08em !important; }
+  .pprev__top > span { padding: 0 !important; background: none !important; }
+  .pcard > div:last-child { padding: 3pt 8pt 7pt !important; gap: 3pt !important; }
+  .ptitle { font-size: 10.5pt !important; }
+  .pdesc { font-size: 8.5pt !important; margin-top: -2pt !important; }
+  .pts { gap: 2pt !important; margin-top: 0 !important; font-size: 8.5pt; line-height: 1.35; }
+  .tags { gap: 3pt !important; }
+  .tag { background: none !important; border: 0.5pt solid #9aa1ab; padding: 0 4pt !important; font-size: 7pt !important; }
+  .bullet { padding-left: 9pt !important; }
+  .bullet::before { background: #000 !important; }
+  .fig { white-space: nowrap; }
+
+  /* Experience: role line, then the points on a thin rule */
+  .exp-panel { padding: 7pt 9pt !important; display: block !important; }
+  .exp-role { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8pt; }
+  .exp-dates { order: 9; margin: 0 !important; padding: 0 !important; background: none !important; font-size: 8.5pt !important; }
+  .exp-title { font-size: 10.5pt !important; margin: 0 !important; }
+  .exp-employer, .exp-location { font-size: 9pt !important; margin: 0 !important; }
+  .exp-points { margin-top: 5pt !important; gap: 2pt !important; padding-left: 9pt !important; }
+  .exp-points::before { display: none !important; }
+  .exp-point { font-size: 9pt; line-height: 1.38 !important; break-inside: avoid; }
+  .exp-point::before { width: 4pt !important; height: 4pt !important; left: -9pt !important; top: 0.52em !important; background: #000 !important; }
+
+  /* Skills: two columns, each group a compact list separated by middle dots */
+  .skills-grid { grid-template-columns: 1fr 1fr !important; gap: 5pt !important; }
+  .skill-group { padding: 5pt 8pt !important; break-inside: avoid; }
+  .skill-group > div[aria-hidden] { display: none !important; }
+  .skill-group__name { font-size: 7.5pt !important; letter-spacing: 0.1em !important; }
+  .skill-group ul { margin-top: 2pt !important; gap: 0 !important; display: block !important; font-size: 8.5pt; line-height: 1.4; }
+  .skill-chip { display: inline !important; padding: 0 !important; border: 0 !important; font-size: 8.5pt !important; background: none !important; }
+  .skill-chip:not(:last-child)::after { content: " · "; }
+
+  /* Education: two columns side by side */
+  .edu-grid { grid-template-columns: 1.3fr 1fr !important; gap: 6pt !important; }
+  .edu-panel { padding: 6pt 9pt !important; break-inside: avoid; }
+  .edu-panel .eyebrow { font-size: 7.5pt !important; }
+  .edu-dates { margin-top: 2pt !important; padding: 0 !important; background: none !important; font-size: 8.5pt !important; }
+  .edu-degree { font-size: 10.5pt !important; margin-top: 1pt !important; }
+  .edu-institution { font-size: 9pt !important; margin-top: 0 !important; }
+  .edu-points { margin-top: 3pt !important; }
+  .edu-point { font-size: 9pt; line-height: 1.38 !important; }
+  .edu-score { margin-top: 4pt !important; padding-top: 3pt !important; border-top: 0.5pt solid #9aa1ab !important; gap: 4pt !important; }
+  .edu-score span { font-size: 9pt !important; letter-spacing: 0.06em !important; }
+  .edu-score span:last-child { font-size: 11pt !important; }
+  .edu-courses { margin-top: 2pt !important; }
+  .edu-course { font-size: 9.5pt !important; }
+}

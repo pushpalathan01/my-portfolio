@@ -1,0 +1,191 @@
+{
+  "320": {
+    "order": [
+      "top",
+      "projects",
+      "experience",
+      "skills",
+      "education",
+      "contact"
+    ],
+    "rule": "05 · Education",
+    "h2": "Education",
+    "degree": "Bachelor of Computer Applications (BCA)",
+    "institution": "Koshys Institute of Management Studies",
+    "dates": "2020–2023",
+    "score": "CGPA 9.4",
+    "points": [
+      "Delivered multiple full-stack projects using industry best practices and strengthened expertise in web development."
+    ],
+    "pointBullet": true,
+    "courses": [
+      "MERN Stack Development Course – Streakify.in (2023)"
+    ],
+    "links": 0,
+    "layout": "stacked",
+    "overflowX": false,
+    "contrast": {
+      "eyebrow": 8.71,
+      "institution": 15.53,
+      "score": 8.71,
+      "scoreLabel": 7.3,
+      "course": 18.72,
+      "point": 7.3
+    },
+    "visibleAfterScroll": true
+  },
+  "375": {
+    "order": [
+      "top",
+      "projects",
+      "experience",
+      "skills",
+      "education",
+      "contact"
+    ],
+    "rule": "05 · Education",
+    "h2": "Education",
+    "degree": "Bachelor of Computer Applications (BCA)",
+    "institution": "Koshys Institute of Management Studies",
+    "dates": "2020–2023",
+    "score": "CGPA 9.4",
+    "points": [
+      "Delivered multiple full-stack projects using industry best practices and strengthened expertise in web development."
+    ],
+    "pointBullet": true,
+    "courses": [
+      "MERN Stack Development Course – Streakify.in (2023)"
+    ],
+    "links": 0,
+    "layout": "stacked",
+    "overflowX": false,
+    "contrast": {
+      "eyebrow": 8.71,
+      "institution": 15.53,
+      "score": 8.71,
+      "scoreLabel": 7.3,
+      "course": 18.72,
+      "point": 7.3
+    },
+    "visibleAfterScroll": true
+  },
+  "768": {
+    "order": [
+      "top",
+      "projects",
+      "experience",
+      "skills",
+      "education",
+      "contact"
+    ],
+    "rule": "05 · Education",
+    "h2": "Education",
+    "degree": "Bachelor of Computer Applications (BCA)",
+    "institution": "Koshys Institute of Management Studies",
+    "dates": "2020–2023",
+    "score": "CGPA 9.4",
+    "points": [
+      "Delivered multiple full-stack projects using industry best practices and strengthened expertise in web development."
+    ],
+    "pointBullet": true,
+    "courses": [
+      "MERN Stack Development Course – Streakify.in (2023)"
+    ],
+    "links": 0,
+    "layout": "side-by-side",
+    "overflowX": false,
+    "contrast": {
+      "eyebrow": 8.71,
+      "institution": 15.53,
+      "score": 8.71,
+      "scoreLabel": 7.3,
+      "course": 18.72,
+      "point": 7.3
+    },
+    "visibleAfterScroll": true
+  },
+  "1024": {
+    "order": [
+      "top",
+      "projects",
+      "experience",
+      "skills",
+      "education",
+      "contact"
+    ],
+    "rule": "05 · Education",
+    "h2": "Education",
+    "degree": "Bachelor of Computer Applications (BCA)",
+    "institution": "Koshys Institute of Management Studies",
+    "dates": "2020–2023",
+    "score": "CGPA 9.4",
+    "points": [
+      "Delivered multiple full-stack projects using industry best practices and strengthened expertise in web development."
+    ],
+    "pointBullet": true,
+    "courses": [
+      "MERN Stack Development Course – Streakify.in (2023)"
+    ],
+    "links": 0,
+    "layout": "side-by-side",
+    "overflowX": false,
+    "contrast": {
+      "eyebrow": 8.71,
+      "institution": 15.53,
+      "score": 8.71,
+      "scoreLabel": 7.3,
+      "course": 18.72,
+      "point": 7.3
+    },
+    "visibleAfterScroll": true
+  },
+  "1440": {
+    "order": [
+      "top",
+      "projects",
+      "experience",
+      "skills",
+      "education",
+      "contact"
+    ],
+    "rule": "05 · Education",
+    "h2": "Education",
+    "degree": "Bachelor of Computer Applications (BCA)",
+    "institution": "Koshys Institute of Management Studies",
+    "dates": "2020–2023",
+    "score": "CGPA 9.4",
+    "points": [
+      "Delivered multiple full-stack projects using industry best practices and strengthened expertise in web development."
+    ],
+    "pointBullet": true,
+    "courses": [
+      "MERN Stack Development Course – Streakify.in (2023)"
+    ],
+    "links": 0,
+    "layout": "side-by-side",
+    "overflowX": false,
+    "contrast": {
+      "eyebrow": 8.71,
+      "institution": 15.53,
+      "score": 8.71,
+      "scoreLabel": 7.3,
+      "course": 18.72,
+      "point": 7.3
+    },
+    "visibleAfterScroll": true
+  },
+  "noJs": {
+    "js": false,
+    "hidden": 0,
+    "points": 0
+  },
+  "reducedMotion": {
+    "hidden": 0
+  },
+  "print": {
+    "text": "rgb(0, 0, 0)",
+    "score": "rgb(0, 0, 0)",
+    "panelBg": "rgb(255, 255, 255)",
+    "display": "block"
+  }
+}

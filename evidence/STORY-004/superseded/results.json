@@ -1,0 +1,506 @@
+{
+  "320": {
+    "viewport": 320,
+    "overflow": false,
+    "sectionOrder": [
+      "top",
+      "projects"
+    ],
+    "projectsDirectlyAfterHero": true,
+    "rule": "02 · Selected projects",
+    "h2": "Selected Projects",
+    "meta": "6 projects · 2023 – 2026",
+    "cardCount": 6,
+    "columns": 1,
+    "tabsOrCarousel": false,
+    "perCard": [
+      {
+        "n": 1,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": [
+          "~35%",
+          "~40%"
+        ]
+      },
+      {
+        "n": 2,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": [
+          "~40–60%"
+        ]
+      },
+      {
+        "n": 3,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      },
+      {
+        "n": 4,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": false,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      },
+      {
+        "n": 5,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      },
+      {
+        "n": 6,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      }
+    ],
+    "contrast": {
+      ".sec-rule": 8.91,
+      ".sec-title": 18.47,
+      ".sec-meta": 8.42,
+      ".pprev__top": 8.7,
+      ".tags li": 8.15,
+      ".pstatus": 7.8,
+      ".ptitle": 17.1,
+      ".plead": 14.43,
+      ".pts li": 7.8,
+      ".fig": 8.25
+    },
+    "minContrast": 7.8,
+    "requests": [
+      "/",
+      "/styles.css",
+      "/favicon.ico"
+    ]
+  },
+  "375": {
+    "viewport": 375,
+    "overflow": false,
+    "sectionOrder": [
+      "top",
+      "projects"
+    ],
+    "projectsDirectlyAfterHero": true,
+    "rule": "02 · Selected projects",
+    "h2": "Selected Projects",
+    "meta": "6 projects · 2023 – 2026",
+    "cardCount": 6,
+    "columns": 1,
+    "tabsOrCarousel": false,
+    "perCard": [
+      {
+        "n": 1,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": [
+          "~35%",
+          "~40%"
+        ]
+      },
+      {
+        "n": 2,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": [
+          "~40–60%"
+        ]
+      },
+      {
+        "n": 3,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      },
+      {
+        "n": 4,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": false,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      },
+      {
+        "n": 5,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      },
+      {
+        "n": 6,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      }
+    ],
+    "contrast": {
+      ".sec-rule": 8.91,
+      ".sec-title": 18.47,
+      ".sec-meta": 8.42,
+      ".pprev__top": 8.7,
+      ".tags li": 8.15,
+      ".pstatus": 7.8,
+      ".ptitle": 17.1,
+      ".plead": 14.43,
+      ".pts li": 7.8,
+      ".fig": 8.25
+    },
+    "minContrast": 7.8,
+    "requests": [
+      "/",
+      "/styles.css"
+    ]
+  },
+  "768": {
+    "viewport": 768,
+    "overflow": false,
+    "sectionOrder": [
+      "top",
+      "projects"
+    ],
+    "projectsDirectlyAfterHero": true,
+    "rule": "02 · Selected projects",
+    "h2": "Selected Projects",
+    "meta": "6 projects · 2023 – 2026",
+    "cardCount": 6,
+    "columns": 2,
+    "tabsOrCarousel": false,
+    "perCard": [
+      {
+        "n": 1,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": [
+          "~35%",
+          "~40%"
+        ]
+      },
+      {
+        "n": 2,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": [
+          "~40–60%"
+        ]
+      },
+      {
+        "n": 3,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      },
+      {
+        "n": 4,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": false,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      },
+      {
+        "n": 5,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      },
+      {
+        "n": 6,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      }
+    ],
+    "contrast": {
+      ".sec-rule": 8.91,
+      ".sec-title": 18.47,
+      ".sec-meta": 8.42,
+      ".pprev__top": 8.7,
+      ".tags li": 8.15,
+      ".pstatus": 7.8,
+      ".ptitle": 17.1,
+      ".plead": 14.43,
+      ".pts li": 7.8,
+      ".fig": 8.25
+    },
+    "minContrast": 7.8,
+    "requests": [
+      "/",
+      "/styles.css"
+    ]
+  },
+  "1440": {
+    "viewport": 1440,
+    "overflow": false,
+    "sectionOrder": [
+      "top",
+      "projects"
+    ],
+    "projectsDirectlyAfterHero": true,
+    "rule": "02 · Selected projects",
+    "h2": "Selected Projects",
+    "meta": "6 projects · 2023 – 2026",
+    "cardCount": 6,
+    "columns": 2,
+    "tabsOrCarousel": false,
+    "perCard": [
+      {
+        "n": 1,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": [
+          "~35%",
+          "~40%"
+        ]
+      },
+      {
+        "n": 2,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": [
+          "~40–60%"
+        ]
+      },
+      {
+        "n": 3,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      },
+      {
+        "n": 4,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": false,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      },
+      {
+        "n": 5,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      },
+      {
+        "n": 6,
+        "periodOk": true,
+        "titleOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "leadOk": true,
+        "ptsOk": true,
+        "status": "Name pending disclosure review",
+        "imgs": 0,
+        "links": 0,
+        "figs": []
+      }
+    ],
+    "contrast": {
+      ".sec-rule": 8.91,
+      ".sec-title": 18.47,
+      ".sec-meta": 8.42,
+      ".pprev__top": 8.7,
+      ".tags li": 8.15,
+      ".pstatus": 7.8,
+      ".ptitle": 17.1,
+      ".plead": 14.43,
+      ".pts li": 7.8,
+      ".fig": 8.25
+    },
+    "minContrast": 7.8,
+    "requests": [
+      "/",
+      "/styles.css"
+    ]
+  },
+  "pendingNamesFound": [],
+  "hover": {
+    "no-preference": {
+      "borderColor": "rgb(125, 185, 245)",
+      "transform": "matrix(1, 0, 0, 1, 0, -2)"
+    },
+    "reduce": {
+      "borderColor": "rgb(125, 185, 245)",
+      "transform": "none"
+    }
+  },
+  "print": {
+    "sectionBg": "rgb(255, 255, 255)",
+    "cardBg": "rgb(255, 255, 255)",
+    "titleColor": "rgb(0, 0, 0)",
+    "breakInside": "avoid",
+    "numberDisplay": "none",
+    "periodVisible": true,
+    "tagsVisible": true,
+    "images": 0
+  },
+  "axSample": [
+    "region: Selected Projects",
+    "heading: Selected Projects",
+    "StaticText: Selected Projects",
+    "article: Full-stack MERN application",
+    "StaticText: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+    "InlineTextBox: Selected Projects",
+    "StaticText: 2023 – 2024",
+    "list: Technologies",
+    "heading: Full-stack MERN application",
+    "list: Technologies",
+    "list: Technologies",
+    "list: Technologies"
+  ]
+}

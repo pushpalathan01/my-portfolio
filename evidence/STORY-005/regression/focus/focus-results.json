@@ -1,0 +1,177 @@
+{
+  "375": {
+    "focusableInDomOrder": [
+      "Skip to content",
+      "PN",
+      "Email me",
+      "LinkedIn (opens in a new tab)",
+      "GitHub (opens in a new tab)",
+      "Selected projects ↓",
+      "pushpalatha6000@gmail.com",
+      "Copy",
+      "LinkedIn (opens in a new tab)",
+      "GitHub (opens in a new tab)",
+      "Back to top"
+    ],
+    "tabOrder": [
+      {
+        "name": "Skip to content",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "PN",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Email me",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "LinkedIn (opens in a new tab)",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "GitHub (opens in a new tab)",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "pushpalatha6000@gmail.com",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Copy",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "LinkedIn (opens in a new tab)",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "GitHub (opens in a new tab)",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Back to top",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Skip to content",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "PN",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      }
+    ],
+    "skipLinkMovesFocusTo": "main"
+  },
+  "1440": {
+    "focusableInDomOrder": [
+      "Skip to content",
+      "PN",
+      "Email me",
+      "LinkedIn (opens in a new tab)",
+      "GitHub (opens in a new tab)",
+      "Selected projects ↓",
+      "pushpalatha6000@gmail.com",
+      "Copy",
+      "LinkedIn (opens in a new tab)",
+      "GitHub (opens in a new tab)",
+      "Back to top"
+    ],
+    "tabOrder": [
+      {
+        "name": "Skip to content",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "PN",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Email me",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "LinkedIn (opens in a new tab)",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "GitHub (opens in a new tab)",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Selected projects ↓",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "pushpalatha6000@gmail.com",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Copy",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "LinkedIn (opens in a new tab)",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "GitHub (opens in a new tab)",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Back to top",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      null
+    ],
+    "skipLinkMovesFocusTo": "main"
+  }
+}

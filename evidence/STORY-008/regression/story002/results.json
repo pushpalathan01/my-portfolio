@@ -1,0 +1,207 @@
+{
+  "hero-375": [
+    {
+      "text": "Email me",
+      "href": "mailto:pushpalatha6000@gmail.com",
+      "target": "",
+      "rel": "",
+      "inFirstScreen": true,
+      "height": 48
+    },
+    {
+      "text": "LinkedIn (opens in a new tab)",
+      "href": "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "inFirstScreen": true,
+      "height": 48
+    },
+    {
+      "text": "GitHub (opens in a new tab)",
+      "href": "https://github.com/pushpalathan01",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "inFirstScreen": true,
+      "height": 48
+    }
+  ],
+  "order-375": "hero__eyebrow > hero__name > roles > hero-actions > hero__summary",
+  "console-375": [
+    "log error: Failed to load resource: the server responded with a status of 404 (Not Found) http://localhost:4173/favicon.ico"
+  ],
+  "thirdParty-375": [],
+  "hero-1440": [
+    {
+      "text": "Email me",
+      "href": "mailto:pushpalatha6000@gmail.com",
+      "target": "",
+      "rel": "",
+      "inFirstScreen": true,
+      "height": 48
+    },
+    {
+      "text": "LinkedIn (opens in a new tab)",
+      "href": "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "inFirstScreen": true,
+      "height": 48
+    },
+    {
+      "text": "GitHub (opens in a new tab)",
+      "href": "https://github.com/pushpalathan01",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "inFirstScreen": true,
+      "height": 48
+    }
+  ],
+  "order-1440": "hero__eyebrow > hero__name > roles > hero__summary > hero-actions",
+  "console-1440": [],
+  "thirdParty-1440": [],
+  "hero-320": [
+    {
+      "text": "Email me",
+      "href": "mailto:pushpalatha6000@gmail.com",
+      "target": "",
+      "rel": "",
+      "inFirstScreen": true,
+      "height": 48
+    },
+    {
+      "text": "LinkedIn (opens in a new tab)",
+      "href": "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "inFirstScreen": true,
+      "height": 48
+    },
+    {
+      "text": "GitHub (opens in a new tab)",
+      "href": "https://github.com/pushpalathan01",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "inFirstScreen": true,
+      "height": 48
+    }
+  ],
+  "order-320": "hero__eyebrow > hero__name > roles > hero-actions > hero__summary",
+  "console-320": [],
+  "thirdParty-320": [],
+  "hero-768": [
+    {
+      "text": "Email me",
+      "href": "mailto:pushpalatha6000@gmail.com",
+      "target": "",
+      "rel": "",
+      "inFirstScreen": true,
+      "height": 48
+    },
+    {
+      "text": "LinkedIn (opens in a new tab)",
+      "href": "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "inFirstScreen": true,
+      "height": 48
+    },
+    {
+      "text": "GitHub (opens in a new tab)",
+      "href": "https://github.com/pushpalathan01",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "inFirstScreen": true,
+      "height": 48
+    }
+  ],
+  "order-768": "hero__eyebrow > hero__name > roles > hero-actions > hero__summary",
+  "console-768": [],
+  "thirdParty-768": [],
+  "contact": {
+    "h2": "Contact",
+    "name": "Pushpalatha N",
+    "roles": "Full Stack Developer | MERN Stack Developer | Software Engineer",
+    "email": "pushpalatha6000@gmail.com",
+    "emailHref": "mailto:pushpalatha6000@gmail.com",
+    "links": [
+      {
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/in/pushpalatha-n-909841450/",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "text": "GitHub",
+        "href": "https://github.com/pushpalathan01",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    ],
+    "text": "06 · CONTACT\n\nContact\n\nPushpalatha N\n\nFull Stack Developer|\nMERN Stack Developer|\nSoftware Engineer\n\nEMAIL\n\npushpalatha6000@gmail.com\nCopy\nLinkedIn\n(opens in a new tab)\nGitHub\n(opens in a new tab)\nPrint / Save as PDF"
+  },
+  "axLinks": [
+    "Skip to content",
+    "Pushpalatha N, back to top",
+    "Email",
+    "Back to top",
+    "Email me",
+    "LinkedIn (opens in a new tab)",
+    "GitHub (opens in a new tab)",
+    "SELECTED PROJECTS ",
+    "pushpalatha6000@gmail.com",
+    "LinkedIn (opens in a new tab)",
+    "GitHub (opens in a new tab)",
+    "Projects",
+    "Experience",
+    "Skills",
+    "Education",
+    "Contact"
+  ],
+  "copy": {
+    "clipboard": "pushpalatha6000@gmail.com",
+    "label": "Copied",
+    "status": "Email address copied"
+  },
+  "copyAfter2s": {
+    "label": "Copy",
+    "status": ""
+  },
+  "blocked": {
+    "selection": "pushpalatha6000@gmail.com",
+    "hint": "Copying is blocked here. The address is selected: copy it manually.",
+    "hintVisible": true
+  },
+  "noJs": {
+    "copyButtonDisplay": "none",
+    "mailto": "mailto:pushpalatha6000@gmail.com",
+    "heroMailto": "mailto:pushpalatha6000@gmail.com"
+  },
+  "phoneScan": [
+    [
+      "/",
+      [],
+      false,
+      false
+    ],
+    [
+      "/assets/index-i4lX9gk8.js",
+      [],
+      false,
+      true
+    ],
+    [
+      "/assets/index-BsLI1zf9.css",
+      [
+        "2147483647",
+        "2147483647",
+        "2147483647"
+      ],
+      false,
+      false
+    ]
+  ],
+  "pageText": {
+    "phoneLike": null,
+    "banned": []
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "375": {
+    "focusableInDomOrder": [
+      "Skip to content",
+      "PN",
+      "Selected projects ↓",
+      "Back to top"
+    ],
+    "tabOrder": [
+      {
+        "name": "Skip to content",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "PN",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Back to top",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Skip to content",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "PN",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      }
+    ],
+    "skipLinkMovesFocusTo": "main"
+  },
+  "1440": {
+    "focusableInDomOrder": [
+      "Skip to content",
+      "PN",
+      "Selected projects ↓",
+      "Back to top"
+    ],
+    "tabOrder": [
+      {
+        "name": "Skip to content",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "PN",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Selected projects ↓",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      {
+        "name": "Back to top",
+        "outline": "solid 2px rgb(125, 179, 255)",
+        "visible": true,
+        "focusVisible": true
+      },
+      null
+    ],
+    "skipLinkMovesFocusTo": "main"
+  }
+}

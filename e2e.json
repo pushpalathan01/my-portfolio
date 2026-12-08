@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skills_paths": [
+    "/Users/pushpalatha/Downloads/e2eengine-main/skills"
+  ],
+  "blueprints_paths": [
+    "workflows",
+    ".e2e/workflows",
+    "/Users/pushpalatha/Downloads/e2eengine-main/workflows"
+  ],
+  "templates_paths": [
+    "templates",
+    ".e2e/templates",
+    "/Users/pushpalatha/Downloads/e2eengine-main/templates"
+  ],
+  "brain_store": ".e2e/brain.json"
+}

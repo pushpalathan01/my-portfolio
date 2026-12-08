@@ -1,0 +1,184 @@
+{
+  "320x640": {
+    "checks": {
+      "viewport": "320x640",
+      "horizontalOverflow": false,
+      "h1Count": 1,
+      "h1Text": "Pushpalatha N",
+      "nameLines": 1,
+      "nameFitsColumn": true,
+      "order": "hero__eyebrow > hero__name > hero__roles > hero__summary > glance",
+      "roleLines": [
+        "Full Stack Developer",
+        "MERN Stack Developer",
+        "Software Engineer"
+      ],
+      "visibleHeadline": "Full Stack Developer MERN Stack Developer Software Engineer",
+      "eyebrowText": "Karnataka, India",
+      "firstScreen": {
+        "eyebrow": true,
+        "name": true,
+        "roles": true
+      },
+      "summaryExact": true,
+      "aboutSectionPresent": false,
+      "glance": [
+        "Experience: 3 years",
+        "Last role: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+        "Core stack: React, Node.js, Express, MongoDB",
+        "Education: BCA, CGPA 9.4"
+      ],
+      "imagesOnPage": 0,
+      "pictureOrSvgImages": 0,
+      "bannedWordsFound": []
+    },
+    "requests": [
+      "http://localhost:4173/",
+      "http://localhost:4173/assets/index-Cpy342E-.js",
+      "http://localhost:4173/assets/index-DbmKu4cg.css",
+      "http://localhost:4173/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "http://localhost:4173/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+      "http://localhost:4173/favicon.ico"
+    ]
+  },
+  "375x812": {
+    "checks": {
+      "viewport": "375x812",
+      "horizontalOverflow": false,
+      "h1Count": 1,
+      "h1Text": "Pushpalatha N",
+      "nameLines": 1,
+      "nameFitsColumn": true,
+      "order": "hero__eyebrow > hero__name > hero__roles > hero__summary > glance",
+      "roleLines": [
+        "Full Stack Developer",
+        "MERN Stack Developer",
+        "Software Engineer"
+      ],
+      "visibleHeadline": "Full Stack Developer MERN Stack Developer Software Engineer",
+      "eyebrowText": "Karnataka, India",
+      "firstScreen": {
+        "eyebrow": true,
+        "name": true,
+        "roles": true
+      },
+      "summaryExact": true,
+      "aboutSectionPresent": false,
+      "glance": [
+        "Experience: 3 years",
+        "Last role: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+        "Core stack: React, Node.js, Express, MongoDB",
+        "Education: BCA, CGPA 9.4"
+      ],
+      "imagesOnPage": 0,
+      "pictureOrSvgImages": 0,
+      "bannedWordsFound": []
+    },
+    "requests": [
+      "http://localhost:4173/",
+      "http://localhost:4173/assets/index-Cpy342E-.js",
+      "http://localhost:4173/assets/index-DbmKu4cg.css",
+      "http://localhost:4173/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "http://localhost:4173/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+    ]
+  },
+  "768x1024": {
+    "checks": {
+      "viewport": "768x1024",
+      "horizontalOverflow": false,
+      "h1Count": 1,
+      "h1Text": "Pushpalatha N",
+      "nameLines": 1,
+      "nameFitsColumn": true,
+      "order": "hero__eyebrow > hero__name > hero__roles > hero__summary > glance",
+      "roleLines": [
+        "Full Stack Developer | MERN Stack Developer | Software Engineer"
+      ],
+      "visibleHeadline": "Full Stack Developer | MERN Stack Developer | Software Engineer",
+      "eyebrowText": "Karnataka, India",
+      "firstScreen": {
+        "eyebrow": true,
+        "name": true,
+        "roles": true
+      },
+      "summaryExact": true,
+      "aboutSectionPresent": false,
+      "glance": [
+        "Experience: 3 years",
+        "Last role: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+        "Core stack: React, Node.js, Express, MongoDB",
+        "Education: BCA, CGPA 9.4"
+      ],
+      "imagesOnPage": 0,
+      "pictureOrSvgImages": 0,
+      "bannedWordsFound": []
+    },
+    "requests": [
+      "http://localhost:4173/",
+      "http://localhost:4173/assets/index-Cpy342E-.js",
+      "http://localhost:4173/assets/index-DbmKu4cg.css",
+      "http://localhost:4173/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "http://localhost:4173/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+    ]
+  },
+  "1440x900": {
+    "checks": {
+      "viewport": "1440x900",
+      "horizontalOverflow": false,
+      "h1Count": 1,
+      "h1Text": "Pushpalatha N",
+      "nameLines": 1,
+      "nameFitsColumn": true,
+      "order": "hero__eyebrow > hero__name > hero__roles > hero__summary > glance",
+      "roleLines": [
+        "Full Stack Developer | MERN Stack Developer |",
+        "Software Engineer"
+      ],
+      "visibleHeadline": "Full Stack Developer | MERN Stack Developer | Software Engineer",
+      "eyebrowText": "Karnataka, India",
+      "firstScreen": {
+        "eyebrow": true,
+        "name": true,
+        "roles": true
+      },
+      "summaryExact": true,
+      "aboutSectionPresent": false,
+      "glance": [
+        "Experience: 3 years",
+        "Last role: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+        "Core stack: React, Node.js, Express, MongoDB",
+        "Education: BCA, CGPA 9.4"
+      ],
+      "imagesOnPage": 0,
+      "pictureOrSvgImages": 0,
+      "bannedWordsFound": []
+    },
+    "requests": [
+      "http://localhost:4173/",
+      "http://localhost:4173/assets/index-Cpy342E-.js",
+      "http://localhost:4173/assets/index-DbmKu4cg.css",
+      "http://localhost:4173/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "http://localhost:4173/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+    ]
+  },
+  "axRoles": [
+    "heading: Pushpalatha N",
+    "list: Professional roles",
+    "StaticText: Pushpalatha N",
+    "StaticText: Pushpalatha ",
+    "heading: Full Stack Engineer",
+    "list: Achievements as Full Stack Engineer",
+    "list: Professional roles",
+    "StaticText: Full Stack Developer",
+    "StaticText: MERN Stack Developer",
+    "StaticText: Software Engineer",
+    "StaticText: Full Stack Engineer",
+    "StaticText: Pushpalatha N",
+    "StaticText: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+    "StaticText: Full Stack Developer",
+    "StaticText: MERN Stack Developer",
+    "StaticText: Software Engineer",
+    "StaticText: Engineered end-to-end MERN application with public website and admin dashboard."
+  ],
+  "printImages": 0
+}

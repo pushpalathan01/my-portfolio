@@ -1,0 +1,827 @@
+{
+  "320": {
+    "viewport": 320,
+    "overflow": false,
+    "sectionOrder": [
+      "top",
+      "projects"
+    ],
+    "projectsDirectlyAfterHero": true,
+    "rule": "02 · Selected projects",
+    "h2": "Selected Projects",
+    "meta": "6 projects · 2023–2026",
+    "cardCount": 6,
+    "columns": 1,
+    "tabsOrCarousel": false,
+    "perCard": [
+      {
+        "n": 1,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 35%",
+          "approximately 40%"
+        ],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#8b93ff",
+          "#5ee1f0"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 2,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 40–60%"
+        ],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#b48cff",
+          "#ff8fd1"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 3,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#4ade9b",
+          "#5ee1f0"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 4,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": false,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#ffc56b",
+          "#ff8a65"
+        ],
+        "tagsBeforeTitleVisually": null,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 5,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#60a5fa",
+          "#8b93ff"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 6,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 2,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#5ee1f0",
+          "#4ade9b"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      }
+    ],
+    "contrast": {
+      ".sec-rule": 7.03,
+      ".sec-title": 19.13,
+      ".sec-meta": 7.63,
+      ".tags li": 13.21,
+      ".ptitle": 17.73,
+      ".pdesc": 7.07,
+      ".pts li": 14.61,
+      ".fig": 11.36
+    },
+    "minContrast": 7.03,
+    "requests": [
+      "/",
+      "/assets/index-sV19HP76.js",
+      "/assets/index-qBvg23k2.css",
+      "/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+      "/favicon.ico"
+    ],
+    "revealBeforeScroll": {
+      "jsClass": true,
+      "hidden": 7,
+      "total": 7
+    },
+    "revealAfterScroll": {
+      "visible": 7
+    }
+  },
+  "375": {
+    "viewport": 375,
+    "overflow": false,
+    "sectionOrder": [
+      "top",
+      "projects"
+    ],
+    "projectsDirectlyAfterHero": true,
+    "rule": "02 · Selected projects",
+    "h2": "Selected Projects",
+    "meta": "6 projects · 2023–2026",
+    "cardCount": 6,
+    "columns": 1,
+    "tabsOrCarousel": false,
+    "perCard": [
+      {
+        "n": 1,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 35%",
+          "approximately 40%"
+        ],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#8b93ff",
+          "#5ee1f0"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 2,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 40–60%"
+        ],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#b48cff",
+          "#ff8fd1"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 3,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#4ade9b",
+          "#5ee1f0"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 4,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": false,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#ffc56b",
+          "#ff8a65"
+        ],
+        "tagsBeforeTitleVisually": null,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 5,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#60a5fa",
+          "#8b93ff"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 6,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 2,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#5ee1f0",
+          "#4ade9b"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      }
+    ],
+    "contrast": {
+      ".sec-rule": 7.03,
+      ".sec-title": 19.13,
+      ".sec-meta": 7.63,
+      ".tags li": 13.21,
+      ".ptitle": 17.73,
+      ".pdesc": 7.07,
+      ".pts li": 14.61,
+      ".fig": 11.36
+    },
+    "minContrast": 7.03,
+    "requests": [
+      "/",
+      "/assets/index-sV19HP76.js",
+      "/assets/index-qBvg23k2.css",
+      "/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+    ],
+    "revealBeforeScroll": {
+      "jsClass": true,
+      "hidden": 7,
+      "total": 7
+    },
+    "revealAfterScroll": {
+      "visible": 7
+    }
+  },
+  "768": {
+    "viewport": 768,
+    "overflow": false,
+    "sectionOrder": [
+      "top",
+      "projects"
+    ],
+    "projectsDirectlyAfterHero": true,
+    "rule": "02 · Selected projects",
+    "h2": "Selected Projects",
+    "meta": "6 projects · 2023–2026",
+    "cardCount": 6,
+    "columns": 2,
+    "tabsOrCarousel": false,
+    "perCard": [
+      {
+        "n": 1,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 35%",
+          "approximately 40%"
+        ],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#8b93ff",
+          "#5ee1f0"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 2,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 40–60%"
+        ],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#b48cff",
+          "#ff8fd1"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 3,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#4ade9b",
+          "#5ee1f0"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 4,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": false,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#ffc56b",
+          "#ff8a65"
+        ],
+        "tagsBeforeTitleVisually": null,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 5,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#60a5fa",
+          "#8b93ff"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 6,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 2,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#5ee1f0",
+          "#4ade9b"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      }
+    ],
+    "contrast": {
+      ".sec-rule": 7.03,
+      ".sec-title": 19.13,
+      ".sec-meta": 7.63,
+      ".tags li": 13.21,
+      ".ptitle": 17.73,
+      ".pdesc": 7.07,
+      ".pts li": 14.61,
+      ".fig": 11.36
+    },
+    "minContrast": 7.03,
+    "requests": [
+      "/",
+      "/assets/index-sV19HP76.js",
+      "/assets/index-qBvg23k2.css",
+      "/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+    ],
+    "revealBeforeScroll": {
+      "jsClass": true,
+      "hidden": 7,
+      "total": 7
+    },
+    "revealAfterScroll": {
+      "visible": 7
+    }
+  },
+  "1440": {
+    "viewport": 1440,
+    "overflow": false,
+    "sectionOrder": [
+      "top",
+      "projects"
+    ],
+    "projectsDirectlyAfterHero": true,
+    "rule": "02 · Selected projects",
+    "h2": "Selected Projects",
+    "meta": "6 projects · 2023–2026",
+    "cardCount": 6,
+    "columns": 2,
+    "tabsOrCarousel": false,
+    "perCard": [
+      {
+        "n": 1,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 35%",
+          "approximately 40%"
+        ],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#8b93ff",
+          "#5ee1f0"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 2,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 40–60%"
+        ],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#b48cff",
+          "#ff8fd1"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 3,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#4ade9b",
+          "#5ee1f0"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 4,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": false,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#ffc56b",
+          "#ff8a65"
+        ],
+        "tagsBeforeTitleVisually": null,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 5,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#60a5fa",
+          "#8b93ff"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 6,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 2,
+        "figsSpoken": [],
+        "shapes": [
+          "ring:hidden",
+          "dash:hidden",
+          "dot:hidden"
+        ],
+        "theme": [
+          "#5ee1f0",
+          "#4ade9b"
+        ],
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      }
+    ],
+    "contrast": {
+      ".sec-rule": 7.03,
+      ".sec-title": 19.13,
+      ".sec-meta": 7.63,
+      ".tags li": 13.21,
+      ".ptitle": 17.73,
+      ".pdesc": 7.07,
+      ".pts li": 14.61,
+      ".fig": 11.36
+    },
+    "minContrast": 7.03,
+    "requests": [
+      "/",
+      "/assets/index-sV19HP76.js",
+      "/assets/index-qBvg23k2.css",
+      "/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+    ],
+    "revealBeforeScroll": {
+      "jsClass": true,
+      "hidden": 7,
+      "total": 7
+    },
+    "revealAfterScroll": {
+      "visible": 7
+    }
+  },
+  "cvNamesInSource": [
+    [
+      "Kolar Nirmithi Kendra",
+      true
+    ],
+    [
+      "ExamGPT",
+      true
+    ],
+    [
+      "Avola App",
+      true
+    ],
+    [
+      "Company Product — Collegemate",
+      true
+    ],
+    [
+      "Reho UPVC — Admin Panel",
+      true
+    ],
+    [
+      "SpaceMaster.io — MERN Full Stack Project",
+      true
+    ]
+  ],
+  "oldPendingNoteGone": true,
+  "hover": {
+    "no-preference": {
+      "gradientBorderOpacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, -6)",
+      "shadow": true,
+      "ringTransform": "matrix(0.824674, 0.663104, -0.663104, 0.824674, 0, 0)"
+    },
+    "reduce": {
+      "gradientBorderOpacity": "1",
+      "transform": "none",
+      "shadow": false,
+      "ringTransform": "none"
+    }
+  },
+  "noJs": {
+    "jsClass": false,
+    "hiddenReveal": 0
+  },
+  "reducedMotion": {
+    "jsClass": true,
+    "hiddenReveal": 0
+  },
+  "print": {
+    "sectionBg": "rgba(0, 0, 0, 0)",
+    "cardBg": "rgb(255, 255, 255)",
+    "titleColor": "rgb(0, 0, 0)",
+    "breakInside": "avoid",
+    "numberDisplay": "none",
+    "periodVisible": true,
+    "shapesPrint": [
+      "none",
+      "none",
+      "none"
+    ],
+    "revealHiddenInPrint": 0,
+    "bodyBg": "rgb(255, 255, 255)",
+    "tagsVisible": true,
+    "images": 0
+  },
+  "axSample": [
+    "region: Selected Projects",
+    "heading: Selected Projects",
+    "StaticText: Selected Projects",
+    "article: Kolar Nirmithi Kendra",
+    "StaticText: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+    "InlineTextBox: Selected Projects",
+    "heading: Kolar Nirmithi Kendra",
+    "list: Technologies",
+    "list: Technologies",
+    "list: Technologies",
+    "list: Technologies",
+    "list: Technologies"
+  ]
+}

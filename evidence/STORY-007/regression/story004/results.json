@@ -1,0 +1,695 @@
+{
+  "320": {
+    "viewport": 320,
+    "overflow": false,
+    "sectionOrder": [
+      "top",
+      "projects",
+      "experience",
+      "skills",
+      "education",
+      "contact"
+    ],
+    "projectsDirectlyAfterHero": true,
+    "rule": "02 · Selected projects",
+    "h2": "Selected Projects",
+    "meta": "6 projects · 2023–2026",
+    "cardCount": 6,
+    "columns": 1,
+    "tabsOrCarousel": false,
+    "perCard": [
+      {
+        "n": 1,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 35%",
+          "approximately 40%"
+        ],
+        "numberHidden": true,
+        "comp": "comp comp--1",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 2,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 40–60%"
+        ],
+        "numberHidden": true,
+        "comp": "comp comp--2",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 3,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--3",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 4,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": false,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--4",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": null,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 5,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--5",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 6,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 2,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--6",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      }
+    ],
+    "contrast": {
+      ".sec-rule": 9.15,
+      ".sec-title": 19.68,
+      ".sec-meta": 7.68,
+      ".tags li": 16.57,
+      ".ptitle": 18.72,
+      ".pdesc": 7.3,
+      ".pts li": 15.53,
+      ".fig": 8.71
+    },
+    "minContrast": 7.3,
+    "requests": [
+      "/",
+      "/assets/index-zp8_Nncc.js",
+      "/assets/index-DKm40Xao.css",
+      "/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+      "/favicon.ico"
+    ],
+    "revealBeforeScroll": {
+      "jsClass": true,
+      "hidden": 19,
+      "total": 19
+    },
+    "revealAfterScroll": {
+      "visible": 19
+    }
+  },
+  "375": {
+    "viewport": 375,
+    "overflow": false,
+    "sectionOrder": [
+      "top",
+      "projects",
+      "experience",
+      "skills",
+      "education",
+      "contact"
+    ],
+    "projectsDirectlyAfterHero": true,
+    "rule": "02 · Selected projects",
+    "h2": "Selected Projects",
+    "meta": "6 projects · 2023–2026",
+    "cardCount": 6,
+    "columns": 1,
+    "tabsOrCarousel": false,
+    "perCard": [
+      {
+        "n": 1,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 35%",
+          "approximately 40%"
+        ],
+        "numberHidden": true,
+        "comp": "comp comp--1",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 2,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 40–60%"
+        ],
+        "numberHidden": true,
+        "comp": "comp comp--2",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 3,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--3",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 4,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": false,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--4",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": null,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 5,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--5",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 6,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 2,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--6",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      }
+    ],
+    "contrast": {
+      ".sec-rule": 9.15,
+      ".sec-title": 19.68,
+      ".sec-meta": 7.68,
+      ".tags li": 16.57,
+      ".ptitle": 18.72,
+      ".pdesc": 7.3,
+      ".pts li": 15.53,
+      ".fig": 8.71
+    },
+    "minContrast": 7.3,
+    "requests": [
+      "/",
+      "/assets/index-zp8_Nncc.js",
+      "/assets/index-DKm40Xao.css",
+      "/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+    ],
+    "revealBeforeScroll": {
+      "jsClass": true,
+      "hidden": 19,
+      "total": 19
+    },
+    "revealAfterScroll": {
+      "visible": 15
+    }
+  },
+  "768": {
+    "viewport": 768,
+    "overflow": false,
+    "sectionOrder": [
+      "top",
+      "projects",
+      "experience",
+      "skills",
+      "education",
+      "contact"
+    ],
+    "projectsDirectlyAfterHero": true,
+    "rule": "02 · Selected projects",
+    "h2": "Selected Projects",
+    "meta": "6 projects · 2023–2026",
+    "cardCount": 6,
+    "columns": 2,
+    "tabsOrCarousel": false,
+    "perCard": [
+      {
+        "n": 1,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 35%",
+          "approximately 40%"
+        ],
+        "numberHidden": true,
+        "comp": "comp comp--1",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 2,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 40–60%"
+        ],
+        "numberHidden": true,
+        "comp": "comp comp--2",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 3,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--3",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 4,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": false,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--4",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": null,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 5,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--5",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 6,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 2,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--6",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      }
+    ],
+    "contrast": {
+      ".sec-rule": 9.15,
+      ".sec-title": 19.68,
+      ".sec-meta": 7.68,
+      ".tags li": 16.57,
+      ".ptitle": 18.72,
+      ".pdesc": 7.3,
+      ".pts li": 15.53,
+      ".fig": 8.71
+    },
+    "minContrast": 7.3,
+    "requests": [
+      "/",
+      "/assets/index-zp8_Nncc.js",
+      "/assets/index-DKm40Xao.css",
+      "/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+    ],
+    "revealBeforeScroll": {
+      "jsClass": true,
+      "hidden": 19,
+      "total": 19
+    },
+    "revealAfterScroll": {
+      "visible": 19
+    }
+  },
+  "1440": {
+    "viewport": 1440,
+    "overflow": false,
+    "sectionOrder": [
+      "top",
+      "projects",
+      "experience",
+      "skills",
+      "education",
+      "contact"
+    ],
+    "projectsDirectlyAfterHero": true,
+    "rule": "02 · Selected projects",
+    "h2": "Selected Projects",
+    "meta": "6 projects · 2023–2026",
+    "cardCount": 6,
+    "columns": 2,
+    "tabsOrCarousel": false,
+    "perCard": [
+      {
+        "n": 1,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 35%",
+          "approximately 40%"
+        ],
+        "numberHidden": true,
+        "comp": "comp comp--1",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 2,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [
+          "approximately 40–60%"
+        ],
+        "numberHidden": true,
+        "comp": "comp comp--2",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 3,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--3",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 4,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": false,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--4",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": null,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 5,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 3,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--5",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      },
+      {
+        "n": 6,
+        "periodOk": true,
+        "titleOk": true,
+        "descOk": true,
+        "tagsOk": true,
+        "tagRowPresent": true,
+        "ptsOk": true,
+        "ptsCount": 2,
+        "figsSpoken": [],
+        "numberHidden": true,
+        "comp": "comp comp--6",
+        "compHiddenFromAT": true,
+        "tagsBeforeTitleVisually": true,
+        "imgs": 0,
+        "links": 0
+      }
+    ],
+    "contrast": {
+      ".sec-rule": 9.15,
+      ".sec-title": 19.68,
+      ".sec-meta": 7.68,
+      ".tags li": 16.57,
+      ".ptitle": 18.72,
+      ".pdesc": 7.3,
+      ".pts li": 15.53,
+      ".fig": 8.71
+    },
+    "minContrast": 7.3,
+    "requests": [
+      "/",
+      "/assets/index-zp8_Nncc.js",
+      "/assets/index-DKm40Xao.css",
+      "/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2"
+    ],
+    "revealBeforeScroll": {
+      "jsClass": true,
+      "hidden": 19,
+      "total": 19
+    },
+    "revealAfterScroll": {
+      "visible": 19
+    }
+  },
+  "cvNamesInSource": [
+    [
+      "Kolar Nirmithi Kendra",
+      true
+    ],
+    [
+      "ExamGPT",
+      true
+    ],
+    [
+      "Avola App",
+      true
+    ],
+    [
+      "Company Product — Collegemate",
+      true
+    ],
+    [
+      "Reho UPVC — Admin Panel",
+      true
+    ],
+    [
+      "SpaceMaster.io — MERN Full Stack Project",
+      true
+    ]
+  ],
+  "oldPendingNoteGone": true,
+  "hover": {
+    "no-preference": {
+      "edge": "rgba(76, 141, 255, 0.65) 0px 0px 0px 1px inset, rgba(76, 141, 255, 0.55) 0px 30px 70px -30px",
+      "transform": "matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, -0.000909091, 0, 0, 0, 1)",
+      "glow": true,
+      "compLift": "40px"
+    },
+    "reduce": {
+      "edge": "rgba(76, 141, 255, 0.65) 0px 0px 0px 1px inset",
+      "transform": "none",
+      "glow": false,
+      "compLift": "none"
+    }
+  },
+  "noJs": {
+    "jsClass": false,
+    "hiddenReveal": 0
+  },
+  "reducedMotion": {
+    "jsClass": true,
+    "hiddenReveal": 0
+  },
+  "print": {
+    "sectionBg": "rgba(0, 0, 0, 0)",
+    "cardBg": "rgb(255, 255, 255)",
+    "titleColor": "rgb(0, 0, 0)",
+    "breakInside": "avoid",
+    "numberDisplay": "none",
+    "periodVisible": true,
+    "compPrint": "none",
+    "revealHiddenInPrint": 0,
+    "bodyBg": "rgb(255, 255, 255)",
+    "tagsVisible": true,
+    "images": 0
+  },
+  "axSample": [
+    "region: Selected Projects",
+    "heading: Selected Projects",
+    "StaticText: Selected Projects",
+    "article: Kolar Nirmithi Kendra",
+    "StaticText: Streakify Technologies Pvt Ltd",
+    "StaticText: Full Stack Engineer, Streakify Technologies Pvt Ltd, 2023–2026",
+    "InlineTextBox: Selected Projects",
+    "heading: Kolar Nirmithi Kendra",
+    "list: Technologies",
+    "list: Technologies",
+    "list: Technologies",
+    "list: Technologies"
+  ]
+}

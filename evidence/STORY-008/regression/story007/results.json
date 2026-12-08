@@ -1,0 +1,662 @@
+{
+  "375": {
+    "links": [
+      [
+        "Projects",
+        "#projects",
+        44
+      ],
+      [
+        "Experience",
+        "#experience",
+        44
+      ],
+      [
+        "Skills",
+        "#skills",
+        44
+      ],
+      [
+        "Education",
+        "#education",
+        44
+      ],
+      [
+        "Contact",
+        "#contact",
+        44
+      ]
+    ],
+    "hamburger": 0,
+    "email": [
+      "Email",
+      "mailto:pushpalatha6000@gmail.com",
+      48
+    ],
+    "strip": {
+      "scrollable": true,
+      "overflowX": "auto"
+    },
+    "atTop": {
+      "current": [],
+      "ariaCurrent": [],
+      "currentColor": null,
+      "otherColor": "rgb(148, 163, 184)",
+      "underline": null,
+      "otherUnderline": "0 1",
+      "pillOpacity": "0",
+      "pillAligned": null,
+      "linkInStrip": null,
+      "headerTop": 0,
+      "headerBottom": 113,
+      "headerBg": "oklab(0.149992 -0.00204372 -0.0207004 / 0.85)",
+      "scrolled": false,
+      "progress": "matrix(0, 0, 0, 1, 0, 0)",
+      "overflowX": false
+    },
+    "sections": {
+      "projects": {
+        "current": [
+          "Projects"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 113,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(0.154123, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 128,
+        "hash": "#projects",
+        "belowHeader": true
+      },
+      "experience": {
+        "current": [
+          "Experience"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 113,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(0.610664, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 128,
+        "hash": "#experience",
+        "belowHeader": true
+      },
+      "skills": {
+        "current": [
+          "Skills"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 113,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(0.749205, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 128,
+        "hash": "#skills",
+        "belowHeader": true
+      },
+      "education": {
+        "current": [
+          "Education"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 113,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(0.885626, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 128,
+        "hash": "#education",
+        "belowHeader": true
+      },
+      "contact": {
+        "current": [
+          "Contact"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 113,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(0.97774, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 128,
+        "hash": "#contact",
+        "belowHeader": true
+      }
+    },
+    "manualScroll": [
+      "Experience"
+    ],
+    "backAtTop": [],
+    "progressAtBottom": "matrix(1, 0, 0, 1, 0, 0)",
+    "backToTop": {
+      "scrollY": 0,
+      "hash": "#top"
+    }
+  },
+  "768": {
+    "links": [
+      [
+        "Projects",
+        "#projects",
+        44
+      ],
+      [
+        "Experience",
+        "#experience",
+        44
+      ],
+      [
+        "Skills",
+        "#skills",
+        44
+      ],
+      [
+        "Education",
+        "#education",
+        44
+      ],
+      [
+        "Contact",
+        "#contact",
+        44
+      ]
+    ],
+    "hamburger": 0,
+    "email": [
+      "Email",
+      "mailto:pushpalatha6000@gmail.com",
+      44
+    ],
+    "strip": {
+      "scrollable": false,
+      "overflowX": "visible"
+    },
+    "atTop": {
+      "current": [],
+      "ariaCurrent": [],
+      "currentColor": null,
+      "otherColor": "rgb(148, 163, 184)",
+      "underline": null,
+      "otherUnderline": "0 1",
+      "pillOpacity": "0",
+      "pillAligned": null,
+      "linkInStrip": null,
+      "headerTop": 0,
+      "headerBottom": 65,
+      "headerBg": "rgba(0, 0, 0, 0)",
+      "scrolled": false,
+      "progress": "matrix(0, 0, 0, 1, 0, 0)",
+      "overflowX": false
+    },
+    "sections": {
+      "projects": {
+        "current": [
+          "Projects"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 65,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(0.164769, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 80,
+        "hash": "#projects",
+        "belowHeader": true
+      },
+      "experience": {
+        "current": [
+          "Experience"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 65,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(0.586517, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 80,
+        "hash": "#experience",
+        "belowHeader": true
+      },
+      "skills": {
+        "current": [
+          "Skills"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 65,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(0.762858, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 80,
+        "hash": "#skills",
+        "belowHeader": true
+      },
+      "education": {
+        "current": [
+          "Education"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 65,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(0.905951, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 80,
+        "hash": "#education",
+        "belowHeader": true
+      },
+      "contact": {
+        "current": [
+          "Contact"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 65,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(1, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 320,
+        "hash": "#contact",
+        "belowHeader": true
+      }
+    },
+    "manualScroll": [
+      "Experience"
+    ],
+    "backAtTop": [],
+    "progressAtBottom": "matrix(1, 0, 0, 1, 0, 0)",
+    "backToTop": {
+      "scrollY": 0,
+      "hash": "#top"
+    }
+  },
+  "1440": {
+    "links": [
+      [
+        "Projects",
+        "#projects",
+        44
+      ],
+      [
+        "Experience",
+        "#experience",
+        44
+      ],
+      [
+        "Skills",
+        "#skills",
+        44
+      ],
+      [
+        "Education",
+        "#education",
+        44
+      ],
+      [
+        "Contact",
+        "#contact",
+        44
+      ]
+    ],
+    "hamburger": 0,
+    "email": [
+      "Email",
+      "mailto:pushpalatha6000@gmail.com",
+      44
+    ],
+    "strip": {
+      "scrollable": false,
+      "overflowX": "visible"
+    },
+    "atTop": {
+      "current": [],
+      "ariaCurrent": [],
+      "currentColor": null,
+      "otherColor": "rgb(148, 163, 184)",
+      "underline": null,
+      "otherUnderline": "0 1",
+      "pillOpacity": "0",
+      "pillAligned": null,
+      "linkInStrip": null,
+      "headerTop": 0,
+      "headerBottom": 65,
+      "headerBg": "rgba(0, 0, 0, 0)",
+      "scrolled": false,
+      "progress": "matrix(0, 0, 0, 1, 0, 0)",
+      "overflowX": false
+    },
+    "sections": {
+      "projects": {
+        "current": [
+          "Projects"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 65,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(0.148624, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 80,
+        "hash": "#projects",
+        "belowHeader": true
+      },
+      "experience": {
+        "current": [
+          "Experience"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 65,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(0.549602, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 80,
+        "hash": "#experience",
+        "belowHeader": true
+      },
+      "skills": {
+        "current": [
+          "Skills"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 65,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(0.72013, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 80,
+        "hash": "#skills",
+        "belowHeader": true
+      },
+      "education": {
+        "current": [
+          "Education"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 65,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(0.842324, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 80,
+        "hash": "#education",
+        "belowHeader": true
+      },
+      "contact": {
+        "current": [
+          "Contact"
+        ],
+        "ariaCurrent": [
+          "location"
+        ],
+        "currentColor": "rgb(255, 255, 255)",
+        "otherColor": "rgb(148, 163, 184)",
+        "underline": "1",
+        "otherUnderline": "0 1",
+        "pillOpacity": "1",
+        "pillAligned": true,
+        "linkInStrip": true,
+        "headerTop": 0,
+        "headerBottom": 65,
+        "headerBg": "oklab(0.20697 -0.003256 -0.0378382 / 0.85)",
+        "scrolled": true,
+        "progress": "matrix(0.989138, 0, 0, 1, 0, 0)",
+        "overflowX": false,
+        "sectionTop": 80,
+        "hash": "#contact",
+        "belowHeader": true
+      }
+    },
+    "manualScroll": [
+      "Experience"
+    ],
+    "backAtTop": [],
+    "progressAtBottom": "matrix(1, 0, 0, 1, 0, 0)",
+    "backToTop": {
+      "scrollY": 0,
+      "hash": "#top"
+    }
+  },
+  "skip": {
+    "text": "Skip to content",
+    "visible": true,
+    "focusAfterEnter": "main"
+  },
+  "tabOrderStart": [
+    "Skip to content",
+    "PN",
+    "Projects",
+    "Experience",
+    "Skills",
+    "Education",
+    "Contact",
+    "Email",
+    "Email me"
+  ],
+  "reducedMotion": {
+    "scrollBehavior": "auto",
+    "educationTopAfter60ms": 80,
+    "headerBottom": 65,
+    "pillTransition": "0s",
+    "backToTopAfter60ms": 0
+  },
+  "noJs": {
+    "375": {
+      "projects": {
+        "hash": "#projects",
+        "top": 128,
+        "headerBottom": 113,
+        "headerBg": "oklab(0.149992 -0.00204372 -0.0207004 / 0.85)",
+        "js": false
+      },
+      "experience": {
+        "hash": "#experience",
+        "top": 128,
+        "headerBottom": 113,
+        "headerBg": "oklab(0.149992 -0.00204372 -0.0207004 / 0.85)",
+        "js": false
+      },
+      "skills": {
+        "hash": "#skills",
+        "top": 128,
+        "headerBottom": 113,
+        "headerBg": "oklab(0.149992 -0.00204372 -0.0207004 / 0.85)",
+        "js": false
+      },
+      "education": {
+        "hash": "#education",
+        "top": 128,
+        "headerBottom": 113,
+        "headerBg": "oklab(0.149992 -0.00204372 -0.0207004 / 0.85)",
+        "js": false
+      },
+      "contact": {
+        "hash": "#contact",
+        "top": 128,
+        "headerBottom": 113,
+        "headerBg": "oklab(0.149992 -0.00204372 -0.0207004 / 0.85)",
+        "js": false
+      }
+    },
+    "1440": {
+      "projects": {
+        "hash": "#projects",
+        "top": 80,
+        "headerBottom": 65,
+        "headerBg": "rgba(15, 23, 41, 0.94)",
+        "js": false
+      },
+      "experience": {
+        "hash": "#experience",
+        "top": 80,
+        "headerBottom": 65,
+        "headerBg": "rgba(15, 23, 41, 0.94)",
+        "js": false
+      },
+      "skills": {
+        "hash": "#skills",
+        "top": 80,
+        "headerBottom": 65,
+        "headerBg": "rgba(15, 23, 41, 0.94)",
+        "js": false
+      },
+      "education": {
+        "hash": "#education",
+        "top": 80,
+        "headerBottom": 65,
+        "headerBg": "rgba(15, 23, 41, 0.94)",
+        "js": false
+      },
+      "contact": {
+        "hash": "#contact",
+        "top": 80,
+        "headerBottom": 65,
+        "headerBg": "rgba(15, 23, 41, 0.94)",
+        "js": false
+      }
+    }
+  }
+}

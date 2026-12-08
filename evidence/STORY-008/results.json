@@ -1,0 +1,272 @@
+{
+  "buttons": [
+    {
+      "text": "Print / Save as PDF",
+      "tag": "BUTTON",
+      "inContact": true,
+      "inFooter": false,
+      "visible": true
+    },
+    {
+      "text": "Print / Save as PDF",
+      "tag": "BUTTON",
+      "inContact": false,
+      "inFooter": true,
+      "visible": true
+    }
+  ],
+  "printCalls": 2,
+  "screenContent": {
+    "name": [
+      "Pushpalatha N"
+    ],
+    "roles": [
+      "Full Stack Developer",
+      "MERN Stack Developer",
+      "Software Engineer"
+    ],
+    "summary": [
+      "Full-stack engineer with 3 years of experience in MERN application development, scalability, and maintenance. Strong expertise in React (Hooks, Context API, Redux), Node.js, Express, and MongoDB, with hands-on experience in authentication, performance optimization, and CI/CD. Proven ability to work across product, design, and backend teams to deliver production-ready solutions."
+    ],
+    "location": [
+      "Karnataka, India"
+    ],
+    "titles": [
+      "Kolar Nirmithi Kendra",
+      "ExamGPT",
+      "Avola App",
+      "Company Product — Collegemate",
+      "Reho UPVC — Admin Panel",
+      "SpaceMaster.io — MERN Full Stack Project"
+    ],
+    "descs": [
+      "Full-stack MERN application",
+      "AI-driven exam prep platform",
+      "Production-grade MERN application",
+      "Live company product",
+      "Admin dashboard",
+      "Public website and admin dashboard"
+    ],
+    "periods": [
+      "2023–2024",
+      "2024–2025",
+      "2025–2026",
+      "2024–2025",
+      "2025–2026",
+      "2024"
+    ],
+    "labels": [
+      "MERN",
+      "MongoDB",
+      "React",
+      "Node.js",
+      "MongoDB",
+      "MERN",
+      "React",
+      "Node.js",
+      "MERN",
+      "REST APIs",
+      "MongoDB"
+    ],
+    "projectPoints": [
+      "Developed full-stack MERN application, improving operational efficiency by ~35%.",
+      "Enhanced MongoDB queries, cutting data retrieval time by ~40%.",
+      "Strengthened frontend performance through reusable React components.",
+      "Delivered AI-driven exam prep platform with adaptive tests and analytics.",
+      "Improved Node.js APIs and MongoDB queries, boosting response speed by ~40–60%.",
+      "Enabled real-time performance tracking to increase user engagement.",
+      "Developed a production-grade MERN application with active users.",
+      "Managed API design, authentication, and performance tuning.",
+      "Worked with product and design teams during active development.",
+      "Developed core modules for a live company product used by real users.",
+      "Integrated backend APIs with frontend components for reliable data flow.",
+      "Ensured scalability, data consistency, and maintainable code.",
+      "Developed an admin dashboard using React and Node.js.",
+      "Established role-based access control and secure API integration.",
+      "Improved database queries and streamlined admin workflows.",
+      "Engineered end-to-end MERN application with public website and admin dashboard.",
+      "Integrated secure REST APIs and optimized MongoDB queries."
+    ],
+    "exp": [
+      "Full Stack Engineer",
+      "Streakify Technologies Pvt Ltd",
+      "Bangalore, Karnataka, IN",
+      "2023–2026"
+    ],
+    "expPoints": [
+      "Developed and maintained 8+ enterprise-scale MERN applications with full frontend and backend ownership.",
+      "Built reusable React components using Hooks and Context API, improving UI consistency and development speed.",
+      "Designed and implemented RESTful APIs using Node.js and Express.js.",
+      "Modeled MongoDB schemas and optimized queries and aggregation pipelines, improving response times by 30–40%.",
+      "Implemented JWT and OAuth-based authentication and authorization.",
+      "Integrated frontend and backend systems for seamless data flow.",
+      "Set up CI/CD pipelines using GitHub Actions and CircleCI.",
+      "Collaborated with designers, product managers, and QA teams to deliver production-ready features."
+    ],
+    "skills": [
+      "Frontend",
+      "Backend",
+      "Database",
+      "DevOps & Tools",
+      "React.js (Hooks, Context API)",
+      "Redux",
+      "JavaScript ES6+",
+      "HTML5",
+      "CSS3",
+      "Bootstrap",
+      "Tailwind CSS",
+      "PrimeReact",
+      "Next.js",
+      "React Native (Expo)",
+      "Node.js",
+      "Express.js",
+      "RESTful APIs",
+      "JWT & OAuth authentication",
+      "GraphQL",
+      "Third-party API integration",
+      "MongoDB",
+      "Mongoose",
+      "Aggregation Pipelines",
+      "Schema Design",
+      "MySQL",
+      "Git",
+      "GitHub",
+      "CI/CD (GitHub Actions, CircleCI)",
+      "AWS (EC2, S3, Lambda)",
+      "Postman",
+      "Jest"
+    ],
+    "edu": [
+      "Bachelor of Computer Applications (BCA)",
+      "Koshys Institute of Management Studies",
+      "2020–2023",
+      "Delivered multiple full-stack projects using industry best practices and strengthened expertise in web development.",
+      "MERN Stack Development Course – Streakify.in (2023)",
+      "CGPA 9.4"
+    ],
+    "contact": [
+      "pushpalatha6000@gmail.com",
+      "linkedin.com/in/pushpalatha-n-909841450",
+      "github.com/pushpalathan01"
+    ]
+  },
+  "print": {
+    "hidden": {
+      ".site-header": true,
+      "nav": true,
+      ".print-button": true,
+      ".hero-actions": true,
+      ".copy-email, [class*=CopyEmail], #contact button": true,
+      "#contact": true,
+      ".hero-object": true,
+      ".blueprint": true,
+      ".accent-glow": true,
+      ".comp": true,
+      ".pprev__num": true,
+      ".hero-highlights": true,
+      ".glance": true,
+      "footer": true,
+      ".contact-floor": true
+    },
+    "visibleButtons": 0,
+    "bodyBg": "rgb(255, 255, 255)",
+    "htmlBg": "rgb(255, 255, 255)",
+    "lightText": [],
+    "backgrounds": [],
+    "links": [
+      {
+        "text": "pushpalatha6000@gmail.com",
+        "href": "mailto:pushpalatha6000@gmail.com"
+      },
+      {
+        "text": "LinkedIn (linkedin.com/in/pushpalatha-n-909841450)",
+        "href": "https://www.linkedin.com/in/pushpalatha-n-909841450/"
+      },
+      {
+        "text": "GitHub (github.com/pushpalathan01)",
+        "href": "https://github.com/pushpalathan01"
+      }
+    ],
+    "srOnlyVisible": [],
+    "revealHidden": 0
+  },
+  "pdf": {
+    "pages": 2,
+    "pagesSameAsMarked": true,
+    "cards": [
+      {
+        "title": "Kolar Nirmithi Kendra",
+        "topPage": 1,
+        "bottomPage": 1
+      },
+      {
+        "title": "ExamGPT",
+        "topPage": 1,
+        "bottomPage": 1
+      },
+      {
+        "title": "Avola App",
+        "topPage": 1,
+        "bottomPage": 1
+      },
+      {
+        "title": "Company Product — Collegemate",
+        "topPage": 1,
+        "bottomPage": 1
+      },
+      {
+        "title": "Reho UPVC — Admin Panel",
+        "topPage": 1,
+        "bottomPage": 1
+      },
+      {
+        "title": "SpaceMaster.io — MERN Full Stack Project",
+        "topPage": 1,
+        "bottomPage": 1
+      }
+    ],
+    "links": [
+      [
+        1,
+        "mailto:pushpalatha6000@gmail.com"
+      ],
+      [
+        1,
+        "https://www.linkedin.com/in/pushpalatha-n-909841450/"
+      ],
+      [
+        1,
+        "https://www.linkedin.com/in/pushpalatha-n-909841450/"
+      ],
+      [
+        1,
+        "https://www.linkedin.com/in/pushpalatha-n-909841450/"
+      ],
+      [
+        1,
+        "https://github.com/pushpalathan01"
+      ],
+      [
+        1,
+        "https://github.com/pushpalathan01"
+      ],
+      [
+        1,
+        "https://github.com/pushpalathan01"
+      ]
+    ],
+    "anyCardSplit": false
+  },
+  "completeness": {
+    "checked": 104,
+    "missing": []
+  },
+  "phoneInPrint": [],
+  "phoneInPdfLinks": [],
+  "noJsPrint": {
+    "js": false,
+    "hidden": 0,
+    "printButtons": 0
+  },
+  "noJsScreenButtons": 0
+}
